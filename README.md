@@ -177,6 +177,7 @@ MCP servers for accessing and managing databases and storage solutions.
 | 28 | **Prisma MCP Server** | Official hosted MCP server (Streamable HTTP, sign in with a Prisma account) for managing Prisma Postgres databases, running SQL, and managing Prisma Compute deployments and Object Storage | [Docs](https://www.prisma.io/docs/ai/tools/mcp-server) |
 | 29 | **RowSafe** | CLI-bundled stdio MCP server for PostgreSQL backup health, migration previews on isolated copies, and opt-in named restore points | [GitHub](https://github.com/rowsafe/rowsafe) |
 | 30 | **nightingale** | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | [GitHub](https://github.com/ccfos/nightingale) |
+| 31 | **gizmoanalytics-mcp** | Cookieless web analytics for AI coding agents. Remote MCP `https://gizmoanalytics.io/mcp` · No auth | [GitHub](https://github.com/sudomichael/gizmoanalytics-mcp) |
 
 ### Web & Content
 
