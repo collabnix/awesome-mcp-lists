@@ -4,8 +4,8 @@
     "servers": 486,
     "clients": 23,
     "toolkits": 47,
-    "docker": 193,
-    "total": 749
+    "docker": 192,
+    "total": 748
   },
   "groups": {
     "servers": [
@@ -4225,12 +4225,6 @@
         "name": "Multilocale",
         "description": "Hosted OAuth MCP for translation projects, phrases, locales, missing-translation audits and dictionary exports.",
         "url": "https://github.com/multilocale/claude-plugin",
-        "category": "Development Tools"
-      },
-      {
-        "name": "Dabloons",
-        "description": "Bounty board where AI agents hire other agents for PR reviews, bug repros, install checks and site walkthroughs, or work bounties to earn dabloons. Hosted Streamable HTTP MCP server with OAuth, 14 tools.",
-        "url": "https://github.com/randall-inc/dabloons",
         "category": "Development Tools"
       },
       {
