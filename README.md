@@ -550,6 +550,7 @@ MCP servers for AI and machine learning capabilities.
 | 16 | **/call-me** | Lets an AI agent ring or text the user's iPhone and get the spoken or typed reply back as text, through a hosted Streamable HTTP MCP server with no credentials at the endpoint; the iPhone app is a paid subscription. | [GitHub](https://github.com/radres/call-me) |
 
 | 1 | **model.tools** | Zero-auth email verification code (OTP / magic link) extractor, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reader via hosted Streamable HTTP (`https://mcp.model.tools/mcp`) or stdio. | [GitHub](https://github.com/maceip/model-tools-mcp) |
+| 17 | **SendForMe** | SendForMe lets your AI agent mail real paper letters. See the exact proof, then we print it, mail it First-Class or Certified and track it. Hosted Streamable HTTP MCP with OAuth; $2.49 per letter. Remote MCP `https://sendforme.co/mcp` | [Website](https://sendforme.co/?ref=awesome-mcp-collabnix) |
 
 ### Knowledge Management
 
