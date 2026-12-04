@@ -608,6 +608,7 @@ MCP servers for AI and machine learning capabilities.
 | 22 | **Wisprs** | Hosted Streamable HTTP MCP server (OAuth) that transcribes audio, video and YouTube links in 100+ languages, then searches, summarizes, translates and exports the transcripts as TXT, SRT, VTT, DOCX or Markdown | [Docs](https://wisprs.co/mcp/setup) |
 | 23 | **CartViral** | Hosted MCP server (Streamable HTTP, OAuth 2.1 or API key) that imports products from a store or product link and makes vertical product videos (photo montages, AI story reels, creator UGC clips), product photos, carousels, static ads and listing copy for e-commerce, returning download links; it never posts to social accounts | [GitHub](https://github.com/artemecom/cartviral-mcp) |
 | 24 | **Makernice** | Generate AI videos and images with 17 models; every job is priced in USD before it runs. | [Docs](https://makernice.com/mcp/) |
+| 25 | **Mint MCP Server** | Hosted Streamable HTTP MCP server for generating and revising static 3D models from text or reference images and downloading them as GLB; tool discovery is public, account operations require Mint OAuth and generation uses Mint Credits. Remote MCP `https://mcp.mint.gg/mcp` · Registry `gg.mint.mcp/mcp` | [Setup](https://mcp.mint.gg/) · [Docs](https://mcp.mint.gg/docs) |
 
 
 
