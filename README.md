@@ -730,6 +730,7 @@ MCP servers for AI and machine learning capabilities.
 | 1 | fastmcp-boilerplate | TypeScript | MCP server built with FastMCP |
 | 2 | dart-mcp-server-template | Dart | Template for Dart MCP servers |
 | 3 | rails-mcp-startup-boilerplate | Ruby | Rails template for paid MCP servers |
+| 4 | [minotauris-extension-starter](https://github.com/RickyFFYT/minotauris-extension-starter) | JavaScript | Zero-dependency starter for an extension that ships a view, a skill and an MCP stdio server; tests cover initialize, tools/list and tools/call over both newline and Content-Length framing |
 
 ## Agent Development Frameworks
 
