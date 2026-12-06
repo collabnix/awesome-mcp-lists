@@ -199,6 +199,7 @@ MCP servers for web search, content access, and web automation.
 | 13 | **chrome-devtools-mcp** | Chrome DevTools MCP server for coding agents - inspect pages, capture logs, and debug | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | 14 | **google_workspace_mcp** | Control Gmail, Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, and Drive with AI via MCP | [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) |
 | 15 | **Scrapling** | 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! | [GitHub](https://github.com/D4Vinci/Scrapling) |
+| — | **GMapsScraper MCP** | Extract Google Maps business leads (names, phones, emails, ratings) for AI agents | [GitHub](https://github.com/gmapsscraper/gmapsscraper-mcp) |
 | 16 | **UI-TARS-desktop** | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra | [GitHub](https://github.com/bytedance/UI-TARS-desktop) |
 | 17 | **gpt-researcher** | An autonomous agent that conducts deep research on any data using any LLM providers | [GitHub](https://github.com/assafelovic/gpt-researcher) |
 | 18 | **Skill_Seekers** | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection | [GitHub](https://github.com/yusufkaraaslan/Skill_Seekers) |
