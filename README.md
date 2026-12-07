@@ -491,7 +491,6 @@ MCP servers for AI and machine learning capabilities.
 | 21 | **ichi-mcp** | Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. | [GitHub](https://github.com/bernik-bot/ichi-mcp) |
 | 22 | **BotVow** | Local MCP server (`uvx botvow`) that creates and verifies Ed25519 co-signed, hash-chained receipts between agents | [GitHub](https://github.com/Santiago1971/botvow) |
 
-
 ### Development Tools
 
 | # | MCP Server | Description | Link |
