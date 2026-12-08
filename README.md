@@ -373,6 +373,7 @@ MCP servers for accessing external services and APIs.
 | 118 | **ATS Jobs MCP** | New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Local stdio server via `npx -y github:GeminiGeorge22/ats-jobs-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/ats-jobs-mcp) |
 | 119 | **Gov Tenders MCP** | Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. Local stdio server via `npx -y github:GeminiGeorge22/gov-tenders-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/gov-tenders-mcp) |
 | 120 | **Nunify** | MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in the Nunify event platform. Remote MCP `https://app.nunify.com/mcp` · OAuth 2.1 | [Website](https://www.nunify.com) |
+| 121 | **BeReach** | Hosted remote MCP server (Streamable HTTP, OAuth, no API key): describe your ideal customer in one sentence or paste a LinkedIn post, and it finds the matching people and companies, reads profiles, lists who reacted to a post, surfaces buying signals and work emails, and helps write the first message; free trial. Remote MCP `https://mcp.bereach.ai/mcp` · Registry `io.github.benjaminb10/bereach` | [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) |
 
 ### AI & Machine Learning
 
