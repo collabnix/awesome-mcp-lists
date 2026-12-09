@@ -527,6 +527,7 @@ MCP servers for AI and machine learning capabilities.
 | 31 | **Carbon Forge** | Source control and a shared record for people and agents: code, files and prose in one record on the server, read and written over MCP. Hosted Streamable HTTP endpoint `https://carbonforge.dev/api/mcp`; public workspaces read without a token, writing needs a bearer token | [Docs](https://carbonforge.dev/docs/p/guides/mcp-anonymous-access) |
 | 32 | **Oh My Android** | Native macOS control panel for the Android Emulator and real devices (dark mode, font scale, locale/RTL, TalkBack, GPS, layout inspector in dp) with a built-in stdio MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. Install: `brew install --cask ateymoori/tap/oh-my-android` | [GitHub](https://github.com/ateymoori/oh-my-android) |
 | 33 | **ComputeFirst** | Free hosted MCP server for deterministic calculations, identifier validation and data transforms; no API key required | [Docs](https://computefirst.net/docs) |
+| 34 | **Dotslug** | Instant domain & username availability checker across 30 curated TLDs (or any ICANN TLD), neutral 7-registrar renewal & 3-year pricing with zero affiliate links, and 30 developer/social handles with honest 3-state verdicts (`https://dotslug.com/mcp`; 15/24h anonymous trial, optional Bearer key) | [Website](https://dotslug.com/mcp-server) · [GitHub](https://github.com/dotslug/dotslug) |
 
 ### Communication
 
