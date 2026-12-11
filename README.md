@@ -140,6 +140,7 @@ MCP servers for managing infrastructure, containers, and DevOps workflows.
 | 71 | **deed.page** | Publish an HTML file, a static folder (tarball) or a JSON file map to a permanent `https://{slug}.deed.page/` URL, then update, roll back versions or attach a custom domain. Hosted Streamable HTTP MCP `https://deed.page/mcp` with 24 tools; no account or auth to publish, the first publish returns an owner token for updates. | [Docs](https://deed.page/docs) · [Skill](https://github.com/f-o-x11/deed-page-skill) |
 | 72 | **TREK** | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. | [GitHub](https://github.com/liketrek/TREK) |
 | 73 | **Kilobat CLI** | Local stdio MCP server for macOS network diagnostics: DNS, latency, route inspection and host connectivity checks; GPL-3.0-only, macOS 14+ and Xcode 16+ for source installation | [GitHub](https://github.com/seifip/kilobat-cli) |
+| 74 | **Zaru** | Hosted MCP gateway: one Streamable HTTP endpoint (`https://mcp.myzaru.com/mcp/v1`, OAuth or Bearer API key) for Claude Code, Cursor, VS Code, Gemini CLI and other clients that reaches GitHub, Carbon Forge and other services connected once; a profile decides which tools each key sees, and writes wait for approval in Zaru Web by default. Free plan | [Docs](https://myzaru.com/guides/one-endpoint-for-every-tool) · [GitHub](https://github.com/100monkeys-ai/aegis-mcp-tools) |
 
 ### Database & Storage
 
