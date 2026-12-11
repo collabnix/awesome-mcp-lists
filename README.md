@@ -581,7 +581,6 @@ MCP servers for AI and machine learning capabilities.
 | 24 | **deja-vu** | Search your past AI coding sessions across 43 coding agents (Claude Code, Codex, Cursor, opencode, Gemini CLI) over stdio MCP (`deja mcp`); local SQLite FTS5 index, no LLM, no embeddings | [GitHub](https://github.com/vshulcz/deja-vu) |
 | 25 | **Ekamula** | Long-term memory for your AI: AI saves what matters as you work and recalls it in later chats, with personal and organization memory and per-note access checked on every request. Hosted Streamable HTTP MCP `https://mcp.ekamula.com/mcp` with OAuth sign-in. [Site](https://ekamula.com/) | [GitHub](https://github.com/walkover-mcp/ekamula) |
 
-
 ### Multimedia & Design
 
 | # | MCP Server | Description | Link |
