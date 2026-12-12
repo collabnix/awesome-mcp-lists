@@ -528,6 +528,7 @@ MCP servers for AI and machine learning capabilities.
 | 32 | **Oh My Android** | Native macOS control panel for the Android Emulator and real devices (dark mode, font scale, locale/RTL, TalkBack, GPS, layout inspector in dp) with a built-in stdio MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. Install: `brew install --cask ateymoori/tap/oh-my-android` | [GitHub](https://github.com/ateymoori/oh-my-android) |
 | 33 | **ComputeFirst** | Free hosted MCP server for deterministic calculations, identifier validation and data transforms; no API key required | [Docs](https://computefirst.net/docs) |
 
+| 34 | **LEGION EPOCH** | Read-only MCP control plane for local AI-agent fleet inventory, capabilities and evidence | [GitHub](https://github.com/zerogemo/legion-epoch) |
 ### Communication
 
 | # | MCP Server | Description | Link |
