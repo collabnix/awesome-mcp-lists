@@ -550,6 +550,7 @@ MCP servers for AI and machine learning capabilities.
 | 16 | **/call-me** | Lets an AI agent ring or text the user's iPhone and get the spoken or typed reply back as text, through a hosted Streamable HTTP MCP server with no credentials at the endpoint; the iPhone app is a paid subscription. | [GitHub](https://github.com/radres/call-me) |
 
 | 1 | **model.tools** | Zero-auth email verification code (OTP / magic link) extractor, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reader via hosted Streamable HTTP (`https://mcp.model.tools/mcp`) or stdio. | [GitHub](https://github.com/maceip/model-tools-mcp) |
+| 2 | **MCPMails** | Remote Streamable HTTP MCP server (85+ tools) for real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM drops) and bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC. Endpoint `https://mcpmails.com/mcp` · Registry `com.mcpmails/mcpmails` | [GitHub](https://github.com/FlicLabs/mcpmails-mcp) · [Docs](https://mcpmails.com/docs) |
 
 ### Knowledge Management
 
