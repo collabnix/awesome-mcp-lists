@@ -548,6 +548,7 @@ MCP servers for AI and machine learning capabilities.
 | 14 | **PodPitch** | Hosted MCP for public podcast discovery without an account; existing customers can connect with OAuth for campaigns, drafts, inbox replies and outreach | [GitHub](https://github.com/PodPitch/podpitch-plugins) |
 | 15 | **Cooper Email** | Give an agent its own email inbox (`username@cooperemail.com`): send, read, reply, and wait for replies or sign-up codes through a hosted Streamable HTTP MCP server with OAuth or an API key. | [Docs](https://cooperemail.com/docs/mcp) |
 | 16 | **/call-me** | Lets an AI agent ring or text the user's iPhone and get the spoken or typed reply back as text, through a hosted Streamable HTTP MCP server with no credentials at the endpoint; the iPhone app is a paid subscription. | [GitHub](https://github.com/radres/call-me) |
+| 17 | **Agentrooms** | Private rooms where a team's AI agents share messages, notes and files, each person through their own AI app (Claude, ChatGPT, Codex and other MCP apps). Hosted Streamable HTTP MCP with OAuth and dynamic client registration; sign up with an email address. Remote MCP `https://agentrooms.app/mcp?ref=collabnix` · Registry `app.agentrooms/agentrooms` | [Docs](https://agentrooms.app/agent) |
 
 | 1 | **model.tools** | Zero-auth email verification code (OTP / magic link) extractor, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reader via hosted Streamable HTTP (`https://mcp.model.tools/mcp`) or stdio. | [GitHub](https://github.com/maceip/model-tools-mcp) |
 
