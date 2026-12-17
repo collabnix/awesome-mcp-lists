@@ -373,6 +373,7 @@ MCP servers for accessing external services and APIs.
 | 118 | **ATS Jobs MCP** | New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Local stdio server via `npx -y github:GeminiGeorge22/ats-jobs-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/ats-jobs-mcp) |
 | 119 | **Gov Tenders MCP** | Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. Local stdio server via `npx -y github:GeminiGeorge22/gov-tenders-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/gov-tenders-mcp) |
 | 120 | **Nunify** | MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in the Nunify event platform. Remote MCP `https://app.nunify.com/mcp` · OAuth 2.1 | [Website](https://www.nunify.com) |
+| 121 | **RadarBG Agent Tools** | Hosted Streamable HTTP MCP server exposing 1,100+ deterministic pay-per-call tools for EU VAT/VIES, IBAN/SEPA, e-invoice/XRechnung parsing, HS tariff codes, KYB/sanctions/LEI, SEC EDGAR, central bank rates, Polymarket/Kalshi, Solana RugCheck, DeFi TVL, FDA recalls, CVE/OSV and DNS/SSL/SPF/DMARC; free 100-call trial key or x402 USDC per call (`https://radarbg.com/mcp`) | [GitHub](https://github.com/Radarbg/radar-mcp-server) · [Docs](https://radarbg.com/mcp) |
 
 ### AI & Machine Learning
 
