@@ -373,6 +373,7 @@ MCP servers for accessing external services and APIs.
 | 118 | **ATS Jobs MCP** | New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Local stdio server via `npx -y github:GeminiGeorge22/ats-jobs-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/ats-jobs-mcp) |
 | 119 | **Gov Tenders MCP** | Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. Local stdio server via `npx -y github:GeminiGeorge22/gov-tenders-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/gov-tenders-mcp) |
 | 120 | **Nunify** | MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in the Nunify event platform. Remote MCP `https://app.nunify.com/mcp` · OAuth 2.1 | [Website](https://www.nunify.com) |
+| 121 | **Capital Refinery — Verified Deal Memory MCP** | Read-only private-markets MCP server (remote Streamable HTTP) exposing cell-cited financials, QoE bridges, covenant headroom, and typed refusals for PE, private credit, and M&A. Endpoint `https://capitalrefinery.com/api/mcp/v1` · API key (tenant-scoped `mcp:read` Bearer) · Registry `com.capitalrefinery/verified-deal-memory` | [GitHub](https://github.com/duainemcdonald/capitalrefinery-mcp) · [Docs](https://capitalrefinery.com/integrations/claude) |
 
 ### AI & Machine Learning
 
