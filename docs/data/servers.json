@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 490,
+    "servers": 491,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 753
+    "total": 754
   },
   "groups": {
     "servers": [
@@ -2227,6 +2227,12 @@
         "name": "awesome-etsy-mcp",
         "description": "Curated list of MCP servers for Etsy sellers and e-commerce research: Etsy API, live Etsy search and shop data, scraping platforms and other marketplaces",
         "url": "https://github.com/GeminiGeorge22/awesome-etsy-mcp",
+        "category": "AI & Machine Learning"
+      },
+      {
+        "name": "Agnost AI MCP",
+        "description": "Hosted MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs; OAuth sign-in, free plan",
+        "url": "https://docs.agnost.ai/agnost-mcp-server",
         "category": "AI & Machine Learning"
       },
       {
