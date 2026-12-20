@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 489,
+    "servers": 490,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 752
+    "total": 753
   },
   "groups": {
     "servers": [
@@ -997,6 +997,12 @@
         "name": "Nova Research (CIVAI)",
         "description": "Hosted Streamable HTTP MCP for deep research and report generation over live web search. Tool discovery is open; tool calls need a Nova account via OAuth or an API key. Endpoint: `https://nova.civai.co/mcp/agents/research-agent`",
         "url": "https://github.com/civai-technologies/research-agent-mcp-by-nova-civai",
+        "category": "Web & Content"
+      },
+      {
+        "name": "Sorsa MCP",
+        "description": "Search public X posts and read profiles, timelines, replies and follower lists via the Sorsa API (local stdio, API key required)",
+        "url": "https://github.com/Sorsa-io/sorsa-mcp",
         "category": "Web & Content"
       },
       {
