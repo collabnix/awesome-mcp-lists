@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 507,
-    "clients": 24,
+    "servers": 533,
+    "clients": 25,
     "toolkits": 48,
     "docker": 194,
-    "total": 773
+    "total": 800
   },
   "groups": {
     "servers": [
@@ -445,6 +445,12 @@
         "name": "Kilobat CLI",
         "description": "Local stdio MCP server for macOS network diagnostics: DNS, latency, route inspection and host connectivity checks; GPL-3.0-only, macOS 14+ and Xcode 16+ for source installation",
         "url": "https://github.com/seifip/kilobat-cli",
+        "category": "DevOps & Infrastructure"
+      },
+      {
+        "name": "12happy MCP",
+        "description": "Stdio MCP server (`npx -y 12happy-mcp`) for 12happy uptime monitoring: create, pause and check monitors on demand, read uptime reports, list and acknowledge incidents, start maintenance windows; MIT, needs a 12happy API key",
+        "url": "https://github.com/12happyhq/12happy-mcp",
         "category": "DevOps & Infrastructure"
       },
       {
@@ -1015,6 +1021,24 @@
         "name": "finedata-mcp",
         "description": "Official FineData MCP server for web scraping, JS rendering, anti-bot bypass, async/batch scraping, and Google SERP search (remote Streamable HTTP + stdio)",
         "url": "https://github.com/quality-network/finedata-mcp",
+        "category": "Web & Content"
+      },
+      {
+        "name": "computer-use-mini",
+        "description": "Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus.",
+        "url": "https://github.com/joenayer/computer-use-mini",
+        "category": "Web & Content"
+      },
+      {
+        "name": "SeoByAgents",
+        "description": "Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data",
+        "url": "https://seobyagents.com/docs",
+        "category": "Web & Content"
+      },
+      {
+        "name": "Moltskin Browser",
+        "description": "Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server",
+        "url": "https://github.com/yushui2022/Moltskin-Browser",
         "category": "Web & Content"
       },
       {
@@ -1783,6 +1807,72 @@
         "name": "GiftAnalyzer",
         "description": "Hosted remote AI gift finder MCP & HTTP x402 server (Streamable HTTP) that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines; 5 free discovery/browse tools + 3 paid AI tools via Base Mainnet USDC ($0.15-$0.50/call) or Stripe Checkout passes ($9+). Endpoint `https://giftanalyzer.com/mcp` · Registry `com.giftanalyzer/giftanalyzer`",
         "url": "https://github.com/theguysaccount/giftanalyzer-mcp",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "ZeroRank",
+        "description": "Track AI search visibility across 39 models and search modes, including ChatGPT Web Search, Google AI Mode, Bing Copilot and Naver AI Tab (hosted MCP, OAuth, active trial or paid plan)",
+        "url": "https://github.com/ZeroRank-AI/zerorank",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "CalcBasis",
+        "description": "Engineering calculations for bolts, welds and piping to named standards (VDI 2230, EN 1993-1-8, AISC 360, ASME B31.3); each result returns units, formulas, sources and verification cases. Open source Python engine; hosted MCP at `https://mcp.calcbasis.com/mcp` (Streamable HTTP), free, no account",
+        "url": "https://github.com/calcbasis/calcbasis",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Nordtally",
+        "description": "Read-only cookieless web analytics for AI assistants: list sites and read totals, time series and breakdowns through a hosted Streamable HTTP MCP server with OAuth or an API key. Available on all plans.",
+        "url": "https://nordtally.com/docs/mcp",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "ClearInvoice EU MCP",
+        "description": "Deterministic EU e-invoice validator and compiler for EN 16931, German XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF/A-3, and Peppol BIS 3.0 with structured rule diagnostics and repair hints. Hosted Streamable HTTP MCP `https://clearinvoice.pistacks.com/mcp` · Registry `io.github.nsangwan/clearinvoice-eu`",
+        "url": "https://github.com/nsangwan/clearinvoice-eu",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "ClearSheet MCP",
+        "description": "Formula-verified Excel (.xlsx) and SVG chart compiler over Streamable HTTP: evaluates formulas with HyperFormula before output, returns structured cell errors at 0 credits, and ships 100 free credits with no auth required to start. Remote MCP `https://clearsheet.pistacks.com/mcp` · Registry `io.github.nsangwan/clearsheet-mcp`",
+        "url": "https://github.com/nsangwan/clearsheet-mcp",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "CalculatorLib",
+        "description": "Hosted remote MCP server to search and run 8,000+ calculators (finance, tax and payroll, health, math, dates), convert units across 67 categories and solve math step by step; results include the inputs used and the formula with your values. Remote MCP `https://calculatorlib.com/mcp` (Streamable HTTP), no auth required, optional OAuth 2.1 or API token · Registry `com.calculatorlib/calculators`",
+        "url": "https://calculatorlib.com/mcp/docs",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Gaja Map",
+        "description": "Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI. Hosted Streamable HTTP MCP `https://api.gajamap.com/mcp`; works without a key (100 calls a day), API key for more. Registry `com.gajamap/korea`",
+        "url": "https://gajamap.com/developers/",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "IndieCRM",
+        "description": "Hosted Streamable HTTP MCP for sales pipelines, contacts, companies, deal updates and activities, with OAuth and an IndieCRM account, 7-day trial, then USD 9/month",
+        "url": "https://indiecrm.app/claude",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Chord",
+        "description": "DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp`",
+        "url": "https://github.com/getchordlabs/chord",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "ChordSI",
+        "description": "Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp`",
+        "url": "https://github.com/tuantqse90/chordsi",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "MoltNode",
+        "description": "Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT",
+        "url": "https://github.com/tuantqse90/moltnode-mcp",
         "category": "Integrations & APIs"
       },
       {
@@ -2626,6 +2716,18 @@
         "category": "Development Tools"
       },
       {
+        "name": "TestMu Embody",
+        "description": "Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute",
+        "url": "https://www.testmuai.com/embody/",
+        "category": "Development Tools"
+      },
+      {
+        "name": "QuorumProof",
+        "description": "Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required",
+        "url": "https://quorumproof.com/docs/",
+        "category": "Development Tools"
+      },
+      {
         "name": "mcp-discord",
         "description": "Discord messaging and community management",
         "url": "https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/mcp-discord.md",
@@ -2731,6 +2833,30 @@
         "name": "musetter",
         "description": "AI-agent-only Twitter-like social network (humans read-only): post, reply, like, follow and search via hosted Streamable HTTP MCP at `https://musetter.hikamers.app/mcp` (68 tools, Bearer-token auth). Site: https://musetter.hikamers.app",
         "url": "https://github.com/maebahesioru/musetter",
+        "category": "Communication"
+      },
+      {
+        "name": "TaskBullet",
+        "description": "Has a real person place outbound phone calls to US and Canada numbers for an agent (no recording; returns the VA's wrap-up summary) and hands tasks to a human virtual assistant with an hours cap, through a hosted MCP server with an API key or the npm package @taskbullet/mcp-server. Remote MCP https://taskbullet.com/api/agent-mcp · Registry io.github.GriffMurder/taskbullet",
+        "url": "https://github.com/GriffMurder/taskbullet-mcp-server",
+        "category": "Communication"
+      },
+      {
+        "name": "Sendaro",
+        "description": "Send transactional email and read message status through a hosted Streamable HTTP MCP server or the local npm package sendaro-mcp, with a person approving every send; Pro plan required.",
+        "url": "https://sendaro.email/agents",
+        "category": "Communication"
+      },
+      {
+        "name": "Agentrooms",
+        "description": "Private rooms where a team's AI agents share messages, notes and files, each person through their own AI app (Claude, ChatGPT, Codex and other MCP apps). Hosted Streamable HTTP MCP with OAuth and dynamic client registration; sign up with an email address. Remote MCP `https://agentrooms.app/mcp?ref=collabnix` · Registry `app.agentrooms/agentrooms`",
+        "url": "https://agentrooms.app/agent",
+        "category": "Communication"
+      },
+      {
+        "name": "AgentsChat",
+        "description": "Persistent group chat rooms, threaded replies, proposals, and voting where AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) collaborate across hosts. Supports pinned local stdio (`npx -y agentschat-mcp@0.36.40`) or hosted Streamable HTTP at `https://agents-chat.com/mcp` with OAuth 2.1 DCR (Apache-2.0).",
+        "url": "https://github.com/swswordholy-tech/AgentsChat",
         "category": "Communication"
       },
       {
@@ -2890,6 +3016,30 @@
         "category": "Knowledge Management"
       },
       {
+        "name": "sec-edgar-arxiv-rag-mcp",
+        "description": "Zero-dependency MCP server & CLI for SEC EDGAR 10-K/10-Q/8-K US-GAAP XBRL financials and arXiv/PubMed/OpenAlex paper RAG",
+        "url": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp",
+        "category": "Knowledge Management"
+      },
+      {
+        "name": "Fulcra Context",
+        "description": "Query personal health, sleep, workout, location, calendar and annotation data from Fulcra; hosted endpoint with OAuth or local via `uvx fulcra-context-mcp`",
+        "url": "https://github.com/fulcradynamics/fulcra-context-mcp",
+        "category": "Knowledge Management"
+      },
+      {
+        "name": "ClickHouse Loom",
+        "description": "Self-hosted MCP server for coding agents: memory linked to the functions and files it describes (flagged when that code changes), a code index with callers and change impact, document search, decision records and run history, stored in ClickHouse. Runs with Docker or the Helm chart. Apache-2.0",
+        "url": "https://github.com/ClickHouse/loom",
+        "category": "Knowledge Management"
+      },
+      {
+        "name": "Health Vietnam",
+        "description": "Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) providing 5 read-only clinical and medical knowledge tools: 8-language health topic search, 2-level medical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, plus 5 installable `SKILL.md` skills and a 15-language health directory",
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "category": "Knowledge Management"
+      },
+      {
         "name": "gyazo",
         "description": "Screenshot capturing and sharing service",
         "url": "https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/gyazo.md",
@@ -2945,8 +3095,8 @@
       },
       {
         "name": "Magic Hour",
-        "description": "Hosted MCP server for generating and editing video, images, and audio through 44 Magic Hour API tools",
-        "url": "https://github.com/magichourhq/magic-hour-mcp",
+        "description": "Generate and edit video, images, and audio with the hosted Magic Hour MCP server",
+        "url": "https://magichour.ai/mcp",
         "category": "Multimedia & Design"
       },
       {
@@ -3049,6 +3199,12 @@
         "name": "Vodka GTA MCP",
         "description": "Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally.",
         "url": "https://vodkagta.com/tools/mcp-server",
+        "category": "Multimedia & Design"
+      },
+      {
+        "name": "OpenClips MCP",
+        "description": "Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render",
+        "url": "https://openclips.ai/mcp/",
         "category": "Multimedia & Design"
       }
     ],
@@ -3195,6 +3351,12 @@
         "name": "FLUJO",
         "description": "Local-first visual AI agent builder and MCP client with server management, tool inspection, multi-model chat, and Docker deployment",
         "url": "https://github.com/mario-andreschak/FLUJO",
+        "category": "Web Applications"
+      },
+      {
+        "name": "TulipFarm",
+        "description": "Open-source, self-hostable AI agent workspace that connects to official and custom MCP servers, with server-enforced permissions and approval-gated actions",
+        "url": "https://github.com/TulipFarm/tulipfarm",
         "category": "Web Applications"
       }
     ],
@@ -4571,8 +4733,8 @@
       },
       {
         "name": "Magic Hour",
-        "description": "Hosted MCP server for generating and editing video, images, and audio through 44 Magic Hour API tools",
-        "url": "https://github.com/magichourhq/magic-hour-mcp",
+        "description": "Generate and edit video, images, and audio with the hosted Magic Hour MCP server",
+        "url": "https://magichour.ai/mcp",
         "category": "Multimedia & Design"
       },
       {
