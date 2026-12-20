@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 486,
+    "servers": 487,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 749
+    "total": 750
   },
   "groups": {
     "servers": [
@@ -2779,6 +2779,12 @@
         "name": "deja-vu",
         "description": "Search your past AI coding sessions across 43 coding agents (Claude Code, Codex, Cursor, opencode, Gemini CLI) over stdio MCP (`deja mcp`); local SQLite FTS5 index, no LLM, no embeddings",
         "url": "https://github.com/vshulcz/deja-vu",
+        "category": "Knowledge Management"
+      },
+      {
+        "name": "-",
+        "description": "Local photographic memory for your Mac and your AI agents.",
+        "url": "https://remyndai.com",
         "category": "Knowledge Management"
       },
       {
