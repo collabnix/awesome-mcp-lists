@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 487,
+    "servers": 488,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 750
+    "total": 751
   },
   "groups": {
     "servers": [
@@ -1717,6 +1717,12 @@
         "name": "Nunify",
         "description": "MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in the Nunify event platform. Remote MCP `https://app.nunify.com/mcp` · OAuth 2.1",
         "url": "https://www.nunify.com",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "traxy",
+        "description": "Hosted remote MCP server (Streamable HTTP, OAuth) at `https://api.traxy.ai/api/v1/mcp` for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams",
+        "url": "https://github.com/traxy-ai/traxy-plugin",
         "category": "Integrations & APIs"
       },
       {
