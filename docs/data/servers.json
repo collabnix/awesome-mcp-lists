@@ -2,10 +2,10 @@
   "generated": true,
   "counts": {
     "servers": 494,
-    "clients": 23,
+    "clients": 24,
     "toolkits": 47,
     "docker": 193,
-    "total": 757
+    "total": 758
   },
   "groups": {
     "servers": [
@@ -3021,6 +3021,12 @@
         "name": "Volt",
         "description": "Open-source AI code editor on VS Code core with MCP client support; runs Claude Code, Codex, OpenCode and Kimi over ACP",
         "url": "https://github.com/LeulAria/VOLT",
+        "category": "Desktop Applications"
+      },
+      {
+        "name": "Praxi-Bot",
+        "description": "Local-first desktop AI agent platform built with Rust and Tauri, with MCP support and approval before actions that change something",
+        "url": "https://github.com/emreocell/Praxi-Bot",
         "category": "Desktop Applications"
       },
       {
