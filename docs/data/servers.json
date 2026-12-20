@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 492,
+    "servers": 493,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 755
+    "total": 756
   },
   "groups": {
     "servers": [
@@ -2359,6 +2359,12 @@
         "name": "ichi-mcp",
         "description": "Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`.",
         "url": "https://github.com/bernik-bot/ichi-mcp",
+        "category": "Security & Authentication"
+      },
+      {
+        "name": "Scavenger Security Labs",
+        "description": "Hosted Streamable HTTP MCP and x402 v2 Base USDC API providing 8 live security audits (Solana SPL rug-pull, EVM token/hook bytecode, multi-chain wallet risk, SSRF URL safety, npm/PyPI supply-chain, MCP tool-poisoning, and DNS/takeover checks)",
+        "url": "https://api.leanupjs.org/docs",
         "category": "Security & Authentication"
       },
       {
