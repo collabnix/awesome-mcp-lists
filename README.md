@@ -709,6 +709,7 @@ MCP servers for AI and machine learning capabilities.
 | 5 | [MCP Config Doctor fixtures](https://github.com/supoju/mcp-config-doctor-fixtures) | Config fixtures | Redaction-safe Codex, Gemini CLI, and VS Code MCP client fixtures for validator tests and bug reports |
 | 6 | [Agent QA](https://github.com/vostride/agent-qa) | TypeScript | Local stdio MCP server for natural-language web and mobile regression tests with retained execution evidence |
 | 7 | [mcpreflight](https://github.com/xka0085-byte/mcpreflight) | Node.js | Read-only preflight for MCP endpoints and x402 payment challenges, plus a weekly public registry census |
+| 8 | [agentest](https://github.com/srpadmanabhuni/agentest) | Python | Local stdio MCP server that lets a coding agent judge a recorded agent run (OpenTelemetry trace or framework log) with offline, deterministic checks, such as a tool called with the wrong arguments or a skipped approval; no LLM judge |
 
 ### Utilities
 
