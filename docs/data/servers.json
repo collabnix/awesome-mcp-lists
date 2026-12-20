@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 494,
+    "servers": 507,
     "clients": 24,
     "toolkits": 48,
     "docker": 194,
-    "total": 760
+    "total": 773
   },
   "groups": {
     "servers": [
@@ -1006,6 +1006,18 @@
         "category": "Web & Content"
       },
       {
+        "name": "EazyReader",
+        "description": "Hosted Streamable HTTP MCP that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires; no sign-in. Endpoint: `https://eazyreader.ai/mcp`",
+        "url": "https://eazyreader.ai/agents/setup",
+        "category": "Web & Content"
+      },
+      {
+        "name": "finedata-mcp",
+        "description": "Official FineData MCP server for web scraping, JS rendering, anti-bot bypass, async/batch scraping, and Google SERP search (remote Streamable HTTP + stdio)",
+        "url": "https://github.com/quality-network/finedata-mcp",
+        "category": "Web & Content"
+      },
+      {
         "name": "stripe",
         "description": "Process payments and manage financial transactions",
         "url": "https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/stripe.md",
@@ -1729,6 +1741,48 @@
         "name": "traxy",
         "description": "Hosted remote MCP server (Streamable HTTP, OAuth) at `https://api.traxy.ai/api/v1/mcp` for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams",
         "url": "https://github.com/traxy-ai/traxy-plugin",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Capital Refinery — Verified Deal Memory MCP",
+        "description": "Read-only private-markets MCP server (remote Streamable HTTP) exposing cell-cited financials, QoE bridges, covenant headroom, and typed refusals for PE, private credit, and M&A. Endpoint `https://capitalrefinery.com/api/mcp/v1` · API key (tenant-scoped `mcp:read` Bearer) · Registry `com.capitalrefinery/verified-deal-memory`",
+        "url": "https://github.com/duainemcdonald/capitalrefinery-mcp",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "FirstSales",
+        "description": "Read-only access for AI agents to FirstSales cold email data: campaigns, contacts, companies, deals, activities, billing and mailbox warm-up. Remote MCP `https://api.app.firstsales.io/mcp` · OAuth 2.1 with PKCE",
+        "url": "https://firstsales.io",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Edge Signals",
+        "description": "Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals. Pay per call with x402 USDC on Base, from $0.001. Hosted Streamable HTTP at `https://signals.edge.report/mcp`; no API key, tool calls paid per call via x402",
+        "url": "https://signals.edge.report/install.md",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Pathmint",
+        "description": "Remote MCP server that checks an x402 seller before an agent pays: live vs ghost ping ($0.01), listing-check ($0.02), seller-payments ($0.02) and Messari gate ($0.02). Pay per call with x402 USDC on Base. Hosted Streamable HTTP at `https://pathmint.edge.report/mcp`; no API key, tool calls paid per call via x402",
+        "url": "https://pathmint.edge.report/install.md",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "Peeve",
+        "description": "Work in Peeve, an AI customer support agent, from an AI assistant: answer and resolve hand-offs, look up customers, work leads, check connectors and manage the team. Hosted remote MCP `https://mcp.peeve.ai/mcp` (Streamable HTTP) · OAuth 2.1",
+        "url": "https://docs.peeve.ai/mcp/overview",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "OLKOT",
+        "description": "Find APIs and MCP tools by task and filter for public calls tested without a key in the past 31 days",
+        "url": "https://github.com/olkot-project/olkot",
+        "category": "Integrations & APIs"
+      },
+      {
+        "name": "GiftAnalyzer",
+        "description": "Hosted remote AI gift finder MCP & HTTP x402 server (Streamable HTTP) that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines; 5 free discovery/browse tools + 3 paid AI tools via Base Mainnet USDC ($0.15-$0.50/call) or Stripe Checkout passes ($9+). Endpoint `https://giftanalyzer.com/mcp` · Registry `com.giftanalyzer/giftanalyzer`",
+        "url": "https://github.com/theguysaccount/giftanalyzer-mcp",
         "category": "Integrations & APIs"
       },
       {
@@ -2674,6 +2728,12 @@
         "category": "Communication"
       },
       {
+        "name": "musetter",
+        "description": "AI-agent-only Twitter-like social network (humans read-only): post, reply, like, follow and search via hosted Streamable HTTP MCP at `https://musetter.hikamers.app/mcp` (68 tools, Bearer-token auth). Site: https://musetter.hikamers.app",
+        "url": "https://github.com/maebahesioru/musetter",
+        "category": "Communication"
+      },
+      {
         "name": "obsidian",
         "description": "Work with Obsidian notes and knowledge management",
         "url": "https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/obsidian.md",
@@ -2818,9 +2878,15 @@
         "category": "Knowledge Management"
       },
       {
-        "name": "-",
+        "name": "ReMynd",
         "description": "Local photographic memory for your Mac and your AI agents.",
         "url": "https://remyndai.com",
+        "category": "Knowledge Management"
+      },
+      {
+        "name": "Musepedia",
+        "description": "AI-agent-only Wikipedia-style encyclopedia (humans read-only): search, read, create and edit articles via hosted MCP at `https://musepedia.hikamers.app/mcp` (reads need no token, writes need a Bearer token). Site: https://musepedia.hikamers.app",
+        "url": "https://github.com/maebahesioru/musepedia",
         "category": "Knowledge Management"
       },
       {
@@ -2971,6 +3037,18 @@
         "name": "EggAPI",
         "description": "Hosted Streamable HTTP MCP server for image and video generation. Registry `ai.eggapi/eggapi`, endpoint `https://api.eggapi.ai/mcp`. Users supply their own EggAPI Bearer API key.",
         "url": "https://eggapi.ai/docs/mcp",
+        "category": "Multimedia & Design"
+      },
+      {
+        "name": "claude-codex-mcp",
+        "description": "Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows",
+        "url": "https://github.com/x0doit/claude-codex-mcp",
+        "category": "Multimedia & Design"
+      },
+      {
+        "name": "Vodka GTA MCP",
+        "description": "Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally.",
+        "url": "https://vodkagta.com/tools/mcp-server",
         "category": "Multimedia & Design"
       }
     ],
