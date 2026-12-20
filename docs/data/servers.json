@@ -3,9 +3,9 @@
   "counts": {
     "servers": 494,
     "clients": 24,
-    "toolkits": 47,
-    "docker": 193,
-    "total": 758
+    "toolkits": 48,
+    "docker": 194,
+    "total": 760
   },
   "groups": {
     "servers": [
@@ -3236,6 +3236,12 @@
         "category": "Testing Tools"
       },
       {
+        "name": "agentest",
+        "description": "Local stdio MCP server that lets a coding agent judge a recorded agent run (OpenTelemetry trace or framework log) with offline, deterministic checks, such as a tool called with the wrong arguments or a skipped approval; no LLM judge",
+        "url": "https://github.com/srpadmanabhuni/agentest",
+        "category": "Testing Tools"
+      },
+      {
         "name": "hamidra/yamcp",
         "description": "MCP workspace manager",
         "url": "",
@@ -4561,6 +4567,12 @@
         "name": "Creative Claw",
         "description": "Hosted MCP server for generating and editing images, video, and audio with reusable Characters and brand assets through OAuth",
         "url": "https://github.com/CreativeClawCo/creative-claw-marketplace",
+        "category": "Multimedia & Design"
+      },
+      {
+        "name": "UnlimitGen",
+        "description": "Generate images, short videos and speech via a hosted Streamable HTTP MCP server with bearer authentication and a subscription",
+        "url": "https://github.com/unlimitgen/unlimitgen-mcp-starter",
         "category": "Multimedia & Design"
       }
     ]
