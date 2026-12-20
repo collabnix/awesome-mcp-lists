@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 493,
+    "servers": 494,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 756
+    "total": 757
   },
   "groups": {
     "servers": [
@@ -2965,6 +2965,12 @@
         "name": "Makernice",
         "description": "Generate AI videos and images with 17 models; every job is priced in USD before it runs.",
         "url": "https://makernice.com/mcp/",
+        "category": "Multimedia & Design"
+      },
+      {
+        "name": "EggAPI",
+        "description": "Hosted Streamable HTTP MCP server for image and video generation. Registry `ai.eggapi/eggapi`, endpoint `https://api.eggapi.ai/mcp`. Users supply their own EggAPI Bearer API key.",
+        "url": "https://eggapi.ai/docs/mcp",
         "category": "Multimedia & Design"
       }
     ],
