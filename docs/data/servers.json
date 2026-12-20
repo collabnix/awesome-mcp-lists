@@ -1,11 +1,11 @@
 {
   "generated": true,
   "counts": {
-    "servers": 488,
+    "servers": 489,
     "clients": 23,
     "toolkits": 47,
     "docker": 193,
-    "total": 751
+    "total": 752
   },
   "groups": {
     "servers": [
@@ -2641,6 +2641,12 @@
         "name": "/call-me",
         "description": "Lets an AI agent ring or text the user's iPhone and get the spoken or typed reply back as text, through a hosted Streamable HTTP MCP server with no credentials at the endpoint; the iPhone app is a paid subscription.",
         "url": "https://github.com/radres/call-me",
+        "category": "Communication"
+      },
+      {
+        "name": "Fax for Agents",
+        "description": "Send and receive faxes from AI agents through the Fax for Agents API, locally or hosted with OAuth. Each fax gets an exact quote and a person's approval before it goes out",
+        "url": "https://github.com/faxforagents/mcp",
         "category": "Communication"
       },
       {
