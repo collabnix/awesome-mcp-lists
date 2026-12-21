@@ -559,6 +559,7 @@ MCP servers for AI and machine learning capabilities.
 | 35 | **TestMu Embody** | Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute | [Website](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody) |
 | 36 | **QuorumProof** | Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required | [Docs](https://quorumproof.com/docs/) · [GitHub](https://github.com/Quorum-Proof/quorumproof-verify) |
 
+| 34 | **LEGION EPOCH** | Read-only MCP control plane for local AI-agent fleet inventory, capabilities and evidence | [GitHub](https://github.com/zerogemo/legion-epoch) |
 ### Communication
 
 | # | MCP Server | Description | Link |
