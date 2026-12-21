@@ -141,6 +141,9 @@ MCP servers for managing infrastructure, containers, and DevOps workflows.
 | 72 | **TREK** | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. | [GitHub](https://github.com/liketrek/TREK) |
 | 73 | **Kilobat CLI** | Local stdio MCP server for macOS network diagnostics: DNS, latency, route inspection and host connectivity checks; GPL-3.0-only, macOS 14+ and Xcode 16+ for source installation | [GitHub](https://github.com/seifip/kilobat-cli) |
 | 74 | **12happy MCP** | Stdio MCP server (`npx -y 12happy-mcp`) for 12happy uptime monitoring: create, pause and check monitors on demand, read uptime reports, list and acknowledge incidents, start maintenance windows; MIT, needs a 12happy API key | [GitHub](https://github.com/12happyhq/12happy-mcp) |
+| 75 | **last30days-skill** | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. | [GitHub](https://github.com/mvanhorn/last30days-skill) |
+| 76 | **spree** | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees. | [GitHub](https://github.com/spree/spree) |
+| 77 | **coral** | Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. | [GitHub](https://github.com/withcoral/coral) |
 
 ### Database & Storage
 
@@ -253,6 +256,11 @@ MCP servers for web search, content access, and web automation.
 | 66 | **computer-use-mini** | Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus. | [GitHub](https://github.com/joenayer/computer-use-mini) |
 | 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
 | 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
+| 69 | **autoclip** | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | [GitHub](https://github.com/zhouxiaoka/autoclip) |
+| 70 | **omniget** | The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. | [GitHub](https://github.com/tonhowtf/omniget) |
+| 71 | **open-seo-mcp-claude-skills** | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. | [GitHub](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) |
+| 72 | **theia** | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE. | [GitHub](https://github.com/eclipse-theia/theia) |
+| 73 | **LobsterAI** | Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord. | [GitHub](https://github.com/netease-youdao/LobsterAI) |
 
 ### Integrations & APIs
 
@@ -399,6 +407,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **ms-365-mcp-server** | A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API | [GitHub](https://github.com/Softeria/ms-365-mcp-server) |
 
 ### AI & Machine Learning
 
@@ -490,6 +499,13 @@ MCP servers for AI and machine learning capabilities.
 | 82 | **awesome-sports-odds-mcp** | Curated list of sports betting odds MCP servers with one provider per sportsbook, book network, exchange or aggregator, plus Claude Code and Cursor connection snippets | [GitHub](https://github.com/GeminiGeorge22/awesome-sports-odds-mcp) |
 | 83 | **awesome-etsy-mcp** | Curated list of MCP servers for Etsy sellers and e-commerce research: Etsy API, live Etsy search and shop data, scraping platforms and other marketplaces | [GitHub](https://github.com/GeminiGeorge22/awesome-etsy-mcp) |
 | 84 | **Agnost AI MCP** | Hosted MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs; OAuth sign-in, free plan | [Docs](https://docs.agnost.ai/agnost-mcp-server) |
+| 85 | **AiToEarn** | Let's use AI to Earn! | [GitHub](https://github.com/yikart/AiToEarn) |
+| 86 | **rocketride-server** | RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production. | [GitHub](https://github.com/rocketride-org/rocketride-server) |
+| 87 | **SurfSense** | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9 | [GitHub](https://github.com/MODSetter/SurfSense) |
+| 88 | **vapi-network** | Buyer-controlled client for x402 API payments in USDC on Base. | [GitHub](https://github.com/vAPI-Network/vapi-network) |
+| 89 | **agy-fast** | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. | [GitHub](https://github.com/INK-Q/agy-fast) |
+| 90 | **skills** | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity. | [GitHub](https://github.com/scenario-labs/skills) |
+| 91 | **awesome-mcp-servers** | Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. | [GitHub](https://github.com/TensorBlock/awesome-mcp-servers) |
 
 ### Security & Authentication
 
@@ -517,6 +533,7 @@ MCP servers for AI and machine learning capabilities.
 | 20 | **Ironheights** | Local scanner for AI agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs: static rules return an allow/blocked decision with findings before install, and flag skills or MCP tool descriptions that change after approval. Runs as a CLI or a stdio MCP server via `npx -y ironheights mcp` | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
 | 21 | **ichi-mcp** | Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. | [GitHub](https://github.com/bernik-bot/ichi-mcp) |
 | 22 | **Scavenger Security Labs** | Hosted Streamable HTTP MCP and x402 v2 Base USDC API providing 8 live security audits (Solana SPL rug-pull, EVM token/hook bytecode, multi-chain wallet risk, SSRF URL safety, npm/PyPI supply-chain, MCP tool-poisoning, and DNS/takeover checks) | [Docs](https://api.leanupjs.org/docs) |
+| 23 | **tradingmcp** | MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP. | [GitHub](https://github.com/atilaahmettaner/tradingmcp) |
 
 ### Development Tools
 
@@ -558,6 +575,8 @@ MCP servers for AI and machine learning capabilities.
 | 34 | **Pitstop** | Check Claude Code task counts and handoff progress in a local queue over read-only stdio | [GitHub](https://github.com/jackpas23/pitstop) |
 | 35 | **TestMu Embody** | Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute | [Website](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody) |
 | 36 | **QuorumProof** | Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required | [Docs](https://quorumproof.com/docs/) · [GitHub](https://github.com/Quorum-Proof/quorumproof-verify) |
+| 37 | **f-ck_data_brokers** | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | [GitHub](https://github.com/gary23w/f-ck_data_brokers) |
+| 38 | **mcp-server** | MCP Server for Burp | [GitHub](https://github.com/danielgallen/mcp-server) |
 
 ### Communication
 
