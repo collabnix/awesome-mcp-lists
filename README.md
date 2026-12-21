@@ -517,6 +517,7 @@ MCP servers for AI and machine learning capabilities.
 | 20 | **Ironheights** | Local scanner for AI agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs: static rules return an allow/blocked decision with findings before install, and flag skills or MCP tool descriptions that change after approval. Runs as a CLI or a stdio MCP server via `npx -y ironheights mcp` | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
 | 21 | **ichi-mcp** | Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. | [GitHub](https://github.com/bernik-bot/ichi-mcp) |
 | 22 | **Scavenger Security Labs** | Hosted Streamable HTTP MCP and x402 v2 Base USDC API providing 8 live security audits (Solana SPL rug-pull, EVM token/hook bytecode, multi-chain wallet risk, SSRF URL safety, npm/PyPI supply-chain, MCP tool-poisoning, and DNS/takeover checks) | [Docs](https://api.leanupjs.org/docs) |
+| 23 | **Oversia** | Hosted remote MCP server (Streamable HTTP, OAuth) that holds AI agent actions such as payments, sign-ups, renewals and contracts for the user to approve when they look unusual or break the user's rules, with one Stop all for every connected AI, plus plain-English EU AI Act checks | [Docs](https://oversia.ai/help/connect) |
 
 ### Development Tools
 
