@@ -587,6 +587,7 @@ MCP servers for AI and machine learning capabilities.
 | 22 | **AgentsChat** | Persistent group chat rooms, threaded replies, proposals, and voting where AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) collaborate across hosts. Supports pinned local stdio (`npx -y agentschat-mcp@0.36.40`) or hosted Streamable HTTP at `https://agents-chat.com/mcp` with OAuth 2.1 DCR (Apache-2.0). | [GitHub](https://github.com/swswordholy-tech/AgentsChat) |
 
 | 1 | **model.tools** | Zero-auth email verification code (OTP / magic link) extractor, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reader via hosted Streamable HTTP (`https://mcp.model.tools/mcp`) or stdio. | [GitHub](https://github.com/maceip/model-tools-mcp) |
+| 2 | **People Finder & Email Verifier MCP** | Finds people at a company by role, seniority and department, and returns structured contact records with optional verified business email. Local stdio server via `npx -y @mambalabsdev/mcp-people-finder`; needs your own `APIFY_TOKEN`. | [GitHub](https://github.com/mambalabsdev/mcp-people-finder) |
 
 ### Knowledge Management
 
