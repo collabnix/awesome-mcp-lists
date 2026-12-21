@@ -273,6 +273,7 @@ MCP servers for accessing external services and APIs.
 | 11 | gdrive | Access and manage files in Google Drive | [GitHub](https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/gdrive.md) |
 | 12 | box | Manage files and folders in Box cloud storage | [GitHub](https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/box.md) |
 | 13 | razorpay | Payment gateway and financial services platform | [GitHub](https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/razorpay.md) |
+| 14 | **DeedArc MCP Server** | Hosted MCP tools for UK bridging-finance assumptions, fees, loan-to-value and indicative net-advance calculations | [Docs](https://deedarc.com/mcp/) |
 | 14 | resend | Email delivery and management service | [GitHub](https://github.com/docker/labs-ai-tools-for-devs/blob/main/prompts/mcp/resend.md) |
 | 15 | **x402engine-mcp** | Connects agents to 108 x402 pay-per-call APIs: 72 LLMs plus image/video, web, code, crypto, audio, travel, and IPFS; supports Base, Solana, and MegaETH | [GitHub](https://github.com/agentc22/x402engine-mcp) |
 | 16 | **mcp-api-bridge-lite** | Free REST API to MCP bridge - connect any REST API to AI assistants with simple YAML configuration, supporting GET, POST, PUT, DELETE with authentication | [GitHub](https://github.com/tiranmoskovitch-dev/mcp-api-bridge-lite) |
