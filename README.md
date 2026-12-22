@@ -655,6 +655,7 @@ MCP servers for AI and machine learning capabilities.
 | 26 | **claude-codex-mcp** | Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows | [GitHub](https://github.com/x0doit/claude-codex-mcp) |
 | 27 | **Vodka GTA MCP** | Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally. | [Docs](https://vodkagta.com/tools/mcp-server) |
 | 28 | **OpenClips MCP** | Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render | [Docs](https://openclips.ai/mcp/) |
+| 29 | **60db** | Text-to-speech, transcription with speaker labels, voice cloning, music, meeting notes and outbound calling from an AI assistant; buying a phone number needs explicit confirmation. Hosted Streamable HTTP MCP `https://mcp.60db.ai/mcp` (OAuth 2.1 or API key), or local stdio; 60db account required | [GitHub](https://github.com/60db-ai/mcp) · [Docs](https://docs.60db.ai/mcp-server/introduction) |
 
 
 
