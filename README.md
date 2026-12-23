@@ -750,6 +750,7 @@ MCP servers for AI and machine learning capabilities.
 | 6 | [Agent QA](https://github.com/vostride/agent-qa) | TypeScript | Local stdio MCP server for natural-language web and mobile regression tests with retained execution evidence |
 | 7 | [mcpreflight](https://github.com/xka0085-byte/mcpreflight) | Node.js | Read-only preflight for MCP endpoints and x402 payment challenges, plus a weekly public registry census |
 | 8 | [agentest](https://github.com/srpadmanabhuni/agentest) | Python | Local stdio MCP server that lets a coding agent judge a recorded agent run (OpenTelemetry trace or framework log) with offline, deterministic checks, such as a tool called with the wrong arguments or a skipped approval; no LLM judge |
+| 9 | [mcp-connector-certifier](https://github.com/scales-baby/mcp-connector-certifier) | TypeScript | CLI that runs 57 checks on a remote MCP server before a Claude Connectors Directory submission: OAuth 2.1 and PKCE, Streamable HTTP, tool annotations, prompt injection wording, and privacy and docs pages |
 
 ### Utilities
 
