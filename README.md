@@ -253,6 +253,7 @@ MCP servers for web search, content access, and web automation.
 | 66 | **computer-use-mini** | Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus. | [GitHub](https://github.com/joenayer/computer-use-mini) |
 | 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
 | 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
+| 69 | **SitePatent** | Read-only remote MCP for a screened directory of startups, tools and online products: search listings, open a listing profile, find alternatives, browse categories, trending and site of the day (7 tools). Streamable HTTP, no sign-in or API key. Remote MCP `https://sitepatent.com/api/mcp` · Registry `com.sitepatent/directory` | [Docs](https://sitepatent.com/mcp) |
 
 ### Integrations & APIs
 
