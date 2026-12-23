@@ -780,6 +780,7 @@ MCP servers for AI and machine learning capabilities.
 | 1 | fastmcp-boilerplate | TypeScript | MCP server built with FastMCP |
 | 2 | dart-mcp-server-template | Dart | Template for Dart MCP servers |
 | 3 | rails-mcp-startup-boilerplate | Ruby | Rails template for paid MCP servers |
+| 4 | [remote-mcp-oauth-starter](https://github.com/scales-baby/remote-mcp-oauth-starter) | TypeScript | Template for a remote MCP server with built-in OAuth 2.1 sign-in (PKCE, Dynamic Client Registration), Streamable HTTP, a Dockerfile, and example read, write and delete tools |
 
 ## Agent Development Frameworks
 
