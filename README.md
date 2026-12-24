@@ -755,12 +755,12 @@ MCP servers for AI and machine learning capabilities.
 
 | # | Tool Name | Language | Description |
 |---|-----------|----------|-------------|
-| 1 | hamidra/yamcp | TypeScript | MCP workspace manager |
-| 2 | punkpeye/mcp-proxy | TypeScript | SSE proxy for MCP servers |
-| 3 | multi-mcp | Python | Multi-MCP Proxy Server |
-| 4 | f/MCPTools | Go | CLI tool for MCP server interactions |
+| 1 | [hamidra/yamcp](https://github.com/hamidra/yamcp) | TypeScript | MCP workspace manager |
+| 2 | [punkpeye/mcp-proxy](https://github.com/punkpeye/mcp-proxy) | TypeScript | SSE proxy for MCP servers |
+| 3 | [multi-mcp](https://github.com/kfirtoledo/multi-mcp) | Python | Multi-MCP Proxy Server |
+| 4 | [f/MCPTools](https://github.com/f/mcptools) | Go | CLI tool for MCP server interactions |
 | 5 | portel-dev/ncp | TypeScript | MCP orchestrator with intelligent discovery, 98.2% accuracy, and 94.8% token savings. Transforms 100+ tools into 2 unified interfaces. [GitHub](https://github.com/portel-dev/ncp) |
-| 6 | strowk/mcp-autotest | Go | YAML-based autotest tool |
+| 6 | [strowk/mcp-autotest](https://github.com/strowk/mcp-autotest) | Go | YAML-based autotest tool |
 | 7 | [MCP Lens](https://github.com/labmimors/dsh-mcp-lens) | TypeScript | DeepSeek Harness plugin that exposes configured MCP catalogs through two model-facing interfaces with allow/deny policy gates and lazy connections |
 | 8 | [Omega MCP Router](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) | JavaScript | Stdio MCP proxy that fronts many upstream servers behind one connection, serves tool schemas from a disk cache, starts each upstream only on its first call, and lets a session switch upstreams on and off |
 
@@ -768,8 +768,8 @@ MCP servers for AI and machine learning capabilities.
 
 | # | Tool Name | Description |
 |---|-----------|-------------|
-| 1 | Glama | Platform for hosting open-source MCP servers |
-| 2 | Smithery | Cloud hosting for MCP servers via containers |
+| 1 | [Glama](https://glama.ai) | Platform for hosting open-source MCP servers |
+| 2 | [Smithery](https://www.smithery.ai) | Cloud hosting for MCP servers via containers |
 | 3 | [ToolRouter](https://toolrouter.com) | Give your AI agent superpowers with access to 150+ tools on demand with just one account. Competitor research, video production, web search, image generation, security scanning, and more. One API key replaces managing dozens of provider accounts. `npx -y toolrouter-mcp` |
 | 4 | [Aident Loadout](https://aident.ai) | Remote MCP capability layer: connect Codex, Claude Code, Cursor, ChatGPT and other MCP clients to their apps and 400+ Skills through one reusable setup (OAuth vault, one balance, audit). MCP URL `https://loadout.aident.ai/mcp`. Skill: [Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill) |
 
