@@ -253,6 +253,8 @@ MCP servers for web search, content access, and web automation.
 | 66 | **computer-use-mini** | Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus. | [GitHub](https://github.com/joenayer/computer-use-mini) |
 | 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
 | 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
+| 69 | **Claim Clock** | Open US class action settlements with deadlines, eligibility, proof rules and official claim sites. Read only, no auth. Endpoint `https://claim-clock.vercel.app/mcp` | [Docs](https://claim-clock.vercel.app/developers/) |
+| 70 | **Smooth or Bumpy** | Turbulence forecast for a US flight route from official aviation weather data. No auth. Endpoint `https://smooth-or-bumpy.vercel.app/mcp` | [Docs](https://smooth-or-bumpy.vercel.app/) |
 
 ### Integrations & APIs
 
@@ -399,6 +401,10 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **Bell Dates** | School dates for the 25 largest US districts, each linked to the official district calendar. Read only, no auth. Endpoint `https://bell-dates.vercel.app/api/mcp` | [Docs](https://bell-dates.vercel.app/developers) |
+| 141 | **Level Check** | H-1B wage level for a salary, job and area, today and after Feb 9, 2027, from DOL OFLC data. No auth. Endpoint `https://h1b-level-check.vercel.app/mcp` | [Docs](https://h1b-level-check.vercel.app/) |
+| 142 | **TractTape** | Geodesic area and distance from GeoJSON, KML, KMZ or coordinates, and KML to GeoJSON. Read only, no auth. Endpoint `https://tracttape.vercel.app/api/mcp` | [Docs](https://tracttape.vercel.app/developers) |
+| 143 | **Which Posters** | US minimum wage, required labor law posters, OSHA 300A, 1099 and deposit rules, each with its official source. No auth. Endpoint `https://which-posters.vercel.app/mcp` | [Docs](https://which-posters.vercel.app/api) |
 
 ### AI & Machine Learning
 
@@ -517,6 +523,7 @@ MCP servers for AI and machine learning capabilities.
 | 20 | **Ironheights** | Local scanner for AI agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs: static rules return an allow/blocked decision with findings before install, and flag skills or MCP tool descriptions that change after approval. Runs as a CLI or a stdio MCP server via `npx -y ironheights mcp` | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
 | 21 | **ichi-mcp** | Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. | [GitHub](https://github.com/bernik-bot/ichi-mcp) |
 | 22 | **Scavenger Security Labs** | Hosted Streamable HTTP MCP and x402 v2 Base USDC API providing 8 live security audits (Solana SPL rug-pull, EVM token/hook bytecode, multi-chain wallet risk, SSRF URL safety, npm/PyPI supply-chain, MCP tool-poisoning, and DNS/takeover checks) | [Docs](https://api.leanupjs.org/docs) |
+| 23 | **Ship Check** | Outside-in scan of a deployed app for exposed keys, open Supabase tables and missing security headers. Read only, no auth. Endpoint `https://uxcontinuum.com/api/mcp` | [Docs](https://uxcontinuum.com/ship-check) |
 
 ### Development Tools
 
@@ -558,6 +565,7 @@ MCP servers for AI and machine learning capabilities.
 | 34 | **Pitstop** | Check Claude Code task counts and handoff progress in a local queue over read-only stdio | [GitHub](https://github.com/jackpas23/pitstop) |
 | 35 | **TestMu Embody** | Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute | [Website](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody) |
 | 36 | **QuorumProof** | Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required | [Docs](https://quorumproof.com/docs/) · [GitHub](https://github.com/Quorum-Proof/quorumproof-verify) |
+| 37 | **Carrykeys** | Check what a Lemon Squeezy store loses on Stripe Managed Payments and validate license keys after the move. No auth for public tools. Endpoint `https://carrykeys.vercel.app/mcp` | [Docs](https://carrykeys.vercel.app/docs) |
 
 ### Communication
 
