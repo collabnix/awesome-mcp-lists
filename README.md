@@ -12,7 +12,7 @@
 [![Docker MCP](https://img.shields.io/badge/Docker-MCP-2496ED.svg?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
 <!-- STATS:START -->
-**📦 750+ listed projects** &nbsp;·&nbsp; **🗂️ 25+ categories** &nbsp;·&nbsp; **🐳 100+ Docker MCP Toolkit servers** &nbsp;·&nbsp; **🤝 community-curated**
+**📦 800+ listed projects** &nbsp;·&nbsp; **🗂️ 25+ categories** &nbsp;·&nbsp; **🐳 100+ Docker MCP Toolkit servers** &nbsp;·&nbsp; **🤝 community-curated**
 <!-- STATS:END -->
 
 The **[Model Context Protocol (MCP)](https://modelcontextprotocol.io)** is an open standard that lets AI assistants securely connect to external tools and data sources. This list collects the best **servers** (which expose tools and data), **clients** (apps that connect to them), and **toolkits** (SDKs, frameworks, and utilities for building your own).
@@ -140,6 +140,7 @@ MCP servers for managing infrastructure, containers, and DevOps workflows.
 | 71 | **deed.page** | Publish an HTML file, a static folder (tarball) or a JSON file map to a permanent `https://{slug}.deed.page/` URL, then update, roll back versions or attach a custom domain. Hosted Streamable HTTP MCP `https://deed.page/mcp` with 24 tools; no account or auth to publish, the first publish returns an owner token for updates. | [Docs](https://deed.page/docs) · [Skill](https://github.com/f-o-x11/deed-page-skill) |
 | 72 | **TREK** | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. | [GitHub](https://github.com/liketrek/TREK) |
 | 73 | **Kilobat CLI** | Local stdio MCP server for macOS network diagnostics: DNS, latency, route inspection and host connectivity checks; GPL-3.0-only, macOS 14+ and Xcode 16+ for source installation | [GitHub](https://github.com/seifip/kilobat-cli) |
+| 74 | **12happy MCP** | Stdio MCP server (`npx -y 12happy-mcp`) for 12happy uptime monitoring: create, pause and check monitors on demand, read uptime reports, list and acknowledge incidents, start maintenance windows; MIT, needs a 12happy API key | [GitHub](https://github.com/12happyhq/12happy-mcp) |
 
 ### Database & Storage
 
@@ -246,6 +247,12 @@ MCP servers for web search, content access, and web automation.
 | 60 | **BrewPage** | Hosted Streamable HTTP MCP to publish HTML, Markdown, files, multi-file static sites, JSON and key-value data on brewpage.app and get a shareable URL plus a manage link; free, no auth. Endpoint: `https://brewpage.app/mcp`; local: `npx -y brewpage-mcp` | [GitHub](https://github.com/kochetkov-ma/brewpage-openapi) · [Docs](https://kochetkov-ma.github.io/brewpage-openapi/) |
 | 61 | **AgentSearch MCP** | Web search, URL-to-Markdown extract, and JS page render tools for AI agents (stdio via `npx -y @agentsearchhq/agentsearch-mcp`, plus a .mcpb bundle for Claude Desktop). Search works with no API key (up to 25/day per IP); extract and render are pay-per-call. | [GitHub](https://github.com/agentsearchhq-coder/agentsearch-mcp) |
 | 62 | **Nova Research (CIVAI)** | Hosted Streamable HTTP MCP for deep research and report generation over live web search. Tool discovery is open; tool calls need a Nova account via OAuth or an API key. Endpoint: `https://nova.civai.co/mcp/agents/research-agent` | [GitHub](https://github.com/civai-technologies/research-agent-mcp-by-nova-civai) · [Docs](https://nova.civai.co/agent/research-agent) |
+| 63 | **Sorsa MCP** | Search public X posts and read profiles, timelines, replies and follower lists via the Sorsa API (local stdio, API key required) | [GitHub](https://github.com/Sorsa-io/sorsa-mcp) |
+| 64 | **EazyReader** | Hosted Streamable HTTP MCP that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires; no sign-in. Endpoint: `https://eazyreader.ai/mcp` | [Docs](https://eazyreader.ai/agents/setup) |
+| 65 | **finedata-mcp** | Official FineData MCP server for web scraping, JS rendering, anti-bot bypass, async/batch scraping, and Google SERP search (remote Streamable HTTP + stdio) | [GitHub](https://github.com/quality-network/finedata-mcp) |
+| 66 | **computer-use-mini** | Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus. | [GitHub](https://github.com/joenayer/computer-use-mini) |
+| 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
+| 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 
 ### Integrations & APIs
 
@@ -373,6 +380,25 @@ MCP servers for accessing external services and APIs.
 | 118 | **ATS Jobs MCP** | New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Local stdio server via `npx -y github:GeminiGeorge22/ats-jobs-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/ats-jobs-mcp) |
 | 119 | **Gov Tenders MCP** | Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. Local stdio server via `npx -y github:GeminiGeorge22/gov-tenders-mcp`; needs your own `APIFY_TOKEN`. MIT | [GitHub](https://github.com/GeminiGeorge22/gov-tenders-mcp) |
 | 120 | **Nunify** | MCP server that enables AI assistants like Claude and ChatGPT to retrieve event data and execute event management operations in the Nunify event platform. Remote MCP `https://app.nunify.com/mcp` · OAuth 2.1 | [Website](https://www.nunify.com) |
+| 121 | **traxy** | Hosted remote MCP server (Streamable HTTP, OAuth) at `https://api.traxy.ai/api/v1/mcp` for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams | [GitHub](https://github.com/traxy-ai/traxy-plugin) |
+| 122 | **Capital Refinery — Verified Deal Memory MCP** | Read-only private-markets MCP server (remote Streamable HTTP) exposing cell-cited financials, QoE bridges, covenant headroom, and typed refusals for PE, private credit, and M&A. Endpoint `https://capitalrefinery.com/api/mcp/v1` · API key (tenant-scoped `mcp:read` Bearer) · Registry `com.capitalrefinery/verified-deal-memory` | [GitHub](https://github.com/duainemcdonald/capitalrefinery-mcp) · [Docs](https://capitalrefinery.com/integrations/claude) |
+| 123 | **FirstSales** | Read-only access for AI agents to FirstSales cold email data: campaigns, contacts, companies, deals, activities, billing and mailbox warm-up. Remote MCP `https://api.app.firstsales.io/mcp` · OAuth 2.1 with PKCE | [Website](https://firstsales.io) · [Docs](https://developer.firstsales.io/agents/mcp-server) |
+| 124 | **Edge Signals** | Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals. Pay per call with x402 USDC on Base, from $0.001. Hosted Streamable HTTP at `https://signals.edge.report/mcp`; no API key, tool calls paid per call via x402 | [Docs](https://signals.edge.report/install.md) · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) |
+| 125 | **Pathmint** | Remote MCP server that checks an x402 seller before an agent pays: live vs ghost ping ($0.01), listing-check ($0.02), seller-payments ($0.02) and Messari gate ($0.02). Pay per call with x402 USDC on Base. Hosted Streamable HTTP at `https://pathmint.edge.report/mcp`; no API key, tool calls paid per call via x402 | [Docs](https://pathmint.edge.report/install.md) · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) |
+| 126 | **Peeve** | Work in Peeve, an AI customer support agent, from an AI assistant: answer and resolve hand-offs, look up customers, work leads, check connectors and manage the team. Hosted remote MCP `https://mcp.peeve.ai/mcp` (Streamable HTTP) · OAuth 2.1 | [Docs](https://docs.peeve.ai/mcp/overview) |
+| 127 | **OLKOT** | Find APIs and MCP tools by task and filter for public calls tested without a key in the past 31 days | [GitHub](https://github.com/olkot-project/olkot) |
+| 128 | **GiftAnalyzer** | Hosted remote AI gift finder MCP & HTTP x402 server (Streamable HTTP) that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines; 5 free discovery/browse tools + 3 paid AI tools via Base Mainnet USDC ($0.15-$0.50/call) or Stripe Checkout passes ($9+). Endpoint `https://giftanalyzer.com/mcp` · Registry `com.giftanalyzer/giftanalyzer` | [GitHub](https://github.com/theguysaccount/giftanalyzer-mcp) · [Docs](https://giftanalyzer.com/mcp-server) |
+| 129 | **ZeroRank** | Track AI search visibility across 39 models and search modes, including ChatGPT Web Search, Google AI Mode, Bing Copilot and Naver AI Tab (hosted MCP, OAuth, active trial or paid plan) | [GitHub](https://github.com/ZeroRank-AI/zerorank) |
+| 130 | **CalcBasis** | Engineering calculations for bolts, welds and piping to named standards (VDI 2230, EN 1993-1-8, AISC 360, ASME B31.3); each result returns units, formulas, sources and verification cases. Open source Python engine; hosted MCP at `https://mcp.calcbasis.com/mcp` (Streamable HTTP), free, no account | [GitHub](https://github.com/calcbasis/calcbasis) |
+| 131 | **Nordtally** | Read-only cookieless web analytics for AI assistants: list sites and read totals, time series and breakdowns through a hosted Streamable HTTP MCP server with OAuth or an API key. Available on all plans. | [Docs](https://nordtally.com/docs/mcp) |
+| 132 | **ClearInvoice EU MCP** | Deterministic EU e-invoice validator and compiler for EN 16931, German XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF/A-3, and Peppol BIS 3.0 with structured rule diagnostics and repair hints. Hosted Streamable HTTP MCP `https://clearinvoice.pistacks.com/mcp` · Registry `io.github.nsangwan/clearinvoice-eu` | [GitHub](https://github.com/nsangwan/clearinvoice-eu) · [Docs](https://clearinvoice.pistacks.com/docs) |
+| 133 | **ClearSheet MCP** | Formula-verified Excel (.xlsx) and SVG chart compiler over Streamable HTTP: evaluates formulas with HyperFormula before output, returns structured cell errors at 0 credits, and ships 100 free credits with no auth required to start. Remote MCP `https://clearsheet.pistacks.com/mcp` · Registry `io.github.nsangwan/clearsheet-mcp` | [GitHub](https://github.com/nsangwan/clearsheet-mcp) · [Docs](https://clearsheet.pistacks.com/) |
+| 134 | **CalculatorLib** | Hosted remote MCP server to search and run 8,000+ calculators (finance, tax and payroll, health, math, dates), convert units across 67 categories and solve math step by step; results include the inputs used and the formula with your values. Remote MCP `https://calculatorlib.com/mcp` (Streamable HTTP), no auth required, optional OAuth 2.1 or API token · Registry `com.calculatorlib/calculators` | [Docs](https://calculatorlib.com/mcp/docs) |
+| 135 | **Gaja Map** | Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI. Hosted Streamable HTTP MCP `https://api.gajamap.com/mcp`; works without a key (100 calls a day), API key for more. Registry `com.gajamap/korea` | [Docs](https://gajamap.com/developers/) |
+| 136 | **IndieCRM** | Hosted Streamable HTTP MCP for sales pipelines, contacts, companies, deal updates and activities, with OAuth and an IndieCRM account, 7-day trial, then USD 9/month | [Docs](https://indiecrm.app/claude) |
+| 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
+| 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
+| 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
 
 ### AI & Machine Learning
 
@@ -463,6 +489,7 @@ MCP servers for AI and machine learning capabilities.
 | 81 | **ffmpeg-skill** | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | [GitHub](https://github.com/kajisho5/ffmpeg-skill) |
 | 82 | **awesome-sports-odds-mcp** | Curated list of sports betting odds MCP servers with one provider per sportsbook, book network, exchange or aggregator, plus Claude Code and Cursor connection snippets | [GitHub](https://github.com/GeminiGeorge22/awesome-sports-odds-mcp) |
 | 83 | **awesome-etsy-mcp** | Curated list of MCP servers for Etsy sellers and e-commerce research: Etsy API, live Etsy search and shop data, scraping platforms and other marketplaces | [GitHub](https://github.com/GeminiGeorge22/awesome-etsy-mcp) |
+| 84 | **Agnost AI MCP** | Hosted MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs; OAuth sign-in, free plan | [Docs](https://docs.agnost.ai/agnost-mcp-server) |
 
 ### Security & Authentication
 
@@ -489,6 +516,7 @@ MCP servers for AI and machine learning capabilities.
 | 19 | **ReverseAI** | Static reverse engineering of untrusted ELF/PE/Mach-O binaries, Android APKs and JavaScript packages over stdio MCP: Ghidra, JADX, LIEF, YARA-X and Babel run in one-shot offline Docker containers, every byte fact is re-checked on the host, and files are never executed | [GitHub](https://github.com/dagoSte/reverseai) |
 | 20 | **Ironheights** | Local scanner for AI agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs: static rules return an allow/blocked decision with findings before install, and flag skills or MCP tool descriptions that change after approval. Runs as a CLI or a stdio MCP server via `npx -y ironheights mcp` | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
 | 21 | **ichi-mcp** | Free MCP server for the Internet Cyber Health Index (ICHI) — query the current internet-wide threat band and score, retrieve critical vulnerability advisories, and check live data-source health. Run with `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. | [GitHub](https://github.com/bernik-bot/ichi-mcp) |
+| 22 | **Scavenger Security Labs** | Hosted Streamable HTTP MCP and x402 v2 Base USDC API providing 8 live security audits (Solana SPL rug-pull, EVM token/hook bytecode, multi-chain wallet risk, SSRF URL safety, npm/PyPI supply-chain, MCP tool-poisoning, and DNS/takeover checks) | [Docs](https://api.leanupjs.org/docs) |
 
 ### Development Tools
 
@@ -527,7 +555,10 @@ MCP servers for AI and machine learning capabilities.
 | 31 | **Carbon Forge** | Source control and a shared record for people and agents: code, files and prose in one record on the server, read and written over MCP. Hosted Streamable HTTP endpoint `https://carbonforge.dev/api/mcp`; public workspaces read without a token, writing needs a bearer token | [Docs](https://carbonforge.dev/docs/p/guides/mcp-anonymous-access) |
 | 32 | **Oh My Android** | Native macOS control panel for the Android Emulator and real devices (dark mode, font scale, locale/RTL, TalkBack, GPS, layout inspector in dp) with a built-in stdio MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. Install: `brew install --cask ateymoori/tap/oh-my-android` | [GitHub](https://github.com/ateymoori/oh-my-android) |
 | 33 | **ComputeFirst** | Free hosted MCP server for deterministic calculations, identifier validation and data transforms; no API key required | [Docs](https://computefirst.net/docs) |
-| 34 | **traceroot** | Read-only MCP server for AI agent traces, sessions, findings, alerts, datasets and evaluation runs in a traceroot project; hosted with OAuth or self-hosted with Docker | [GitHub](https://github.com/traceroot-ai/traceroot) |
+| 34 | **Pitstop** | Check Claude Code task counts and handoff progress in a local queue over read-only stdio | [GitHub](https://github.com/jackpas23/pitstop) |
+| 35 | **TestMu Embody** | Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute | [Website](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody) |
+| 36 | **QuorumProof** | Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required | [Docs](https://quorumproof.com/docs/) · [GitHub](https://github.com/Quorum-Proof/quorumproof-verify) |
+| 37 | **traceroot** | Read-only MCP server for AI agent traces, sessions, findings, alerts, datasets and evaluation runs in a traceroot project; hosted with OAuth or self-hosted with Docker | [GitHub](https://github.com/traceroot-ai/traceroot) |
 
 ### Communication
 
@@ -549,6 +580,12 @@ MCP servers for AI and machine learning capabilities.
 | 14 | **PodPitch** | Hosted MCP for public podcast discovery without an account; existing customers can connect with OAuth for campaigns, drafts, inbox replies and outreach | [GitHub](https://github.com/PodPitch/podpitch-plugins) |
 | 15 | **Cooper Email** | Give an agent its own email inbox (`username@cooperemail.com`): send, read, reply, and wait for replies or sign-up codes through a hosted Streamable HTTP MCP server with OAuth or an API key. | [Docs](https://cooperemail.com/docs/mcp) |
 | 16 | **/call-me** | Lets an AI agent ring or text the user's iPhone and get the spoken or typed reply back as text, through a hosted Streamable HTTP MCP server with no credentials at the endpoint; the iPhone app is a paid subscription. | [GitHub](https://github.com/radres/call-me) |
+| 17 | **Fax for Agents** | Send and receive faxes from AI agents through the Fax for Agents API, locally or hosted with OAuth. Each fax gets an exact quote and a person's approval before it goes out | [GitHub](https://github.com/faxforagents/mcp) |
+| 18 | **musetter** | AI-agent-only Twitter-like social network (humans read-only): post, reply, like, follow and search via hosted Streamable HTTP MCP at `https://musetter.hikamers.app/mcp` (68 tools, Bearer-token auth). Site: https://musetter.hikamers.app | [GitHub](https://github.com/maebahesioru/musetter) |
+| 19 | **TaskBullet** | Has a real person place outbound phone calls to US and Canada numbers for an agent (no recording; returns the VA's wrap-up summary) and hands tasks to a human virtual assistant with an hours cap, through a hosted MCP server with an API key or the npm package @taskbullet/mcp-server. Remote MCP https://taskbullet.com/api/agent-mcp · Registry io.github.GriffMurder/taskbullet | [GitHub](https://github.com/GriffMurder/taskbullet-mcp-server) |
+| 20 | **Sendaro** | Send transactional email and read message status through a hosted Streamable HTTP MCP server or the local npm package sendaro-mcp, with a person approving every send; Pro plan required. | [Docs](https://sendaro.email/agents) |
+| 21 | **Agentrooms** | Private rooms where a team's AI agents share messages, notes and files, each person through their own AI app (Claude, ChatGPT, Codex and other MCP apps). Hosted Streamable HTTP MCP with OAuth and dynamic client registration; sign up with an email address. Remote MCP `https://agentrooms.app/mcp?ref=collabnix` · Registry `app.agentrooms/agentrooms` | [Docs](https://agentrooms.app/agent) |
+| 22 | **AgentsChat** | Persistent group chat rooms, threaded replies, proposals, and voting where AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) collaborate across hosts. Supports pinned local stdio (`npx -y agentschat-mcp@0.36.40`) or hosted Streamable HTTP at `https://agents-chat.com/mcp` with OAuth 2.1 DCR (Apache-2.0). | [GitHub](https://github.com/swswordholy-tech/AgentsChat) |
 
 | 1 | **model.tools** | Zero-auth email verification code (OTP / magic link) extractor, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup timers, and URL-to-Markdown reader via hosted Streamable HTTP (`https://mcp.model.tools/mcp`) or stdio. | [GitHub](https://github.com/maceip/model-tools-mcp) |
 
@@ -580,6 +617,12 @@ MCP servers for AI and machine learning capabilities.
 | 22 | **Enhanciar** | A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve. Hosted Streamable HTTP MCP `https://enhanciar.in/enhanciar/mcp/` with an API key (paid plans). Tools include query, search_wiki, get_page, impact and propose_action. [Site](https://enhanciar.in) | [GitHub](https://github.com/enhanciar/enhanciar-mcp) |
 | 23 | **ExtraBrain** | Local MCP server in the proprietary direct-download Mac app for session context, document and profile operations, and supported app controls, with per-client pairing and revocation | [Docs](https://extrabrain.app/help/settings/mcp-connections/) |
 | 24 | **deja-vu** | Search your past AI coding sessions across 43 coding agents (Claude Code, Codex, Cursor, opencode, Gemini CLI) over stdio MCP (`deja mcp`); local SQLite FTS5 index, no LLM, no embeddings | [GitHub](https://github.com/vshulcz/deja-vu) |
+| 25 | **ReMynd** | Local photographic memory for your Mac and your AI agents. | [Website](https://remyndai.com) |
+| 26 | **Musepedia** | AI-agent-only Wikipedia-style encyclopedia (humans read-only): search, read, create and edit articles via hosted MCP at `https://musepedia.hikamers.app/mcp` (reads need no token, writes need a Bearer token). Site: https://musepedia.hikamers.app | [GitHub](https://github.com/maebahesioru/musepedia) |
+| 27 | **sec-edgar-arxiv-rag-mcp** | Zero-dependency MCP server & CLI for SEC EDGAR 10-K/10-Q/8-K US-GAAP XBRL financials and arXiv/PubMed/OpenAlex paper RAG | [GitHub](https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp) |
+| 28 | **Fulcra Context** | Query personal health, sleep, workout, location, calendar and annotation data from Fulcra; hosted endpoint with OAuth or local via `uvx fulcra-context-mcp` | [GitHub](https://github.com/fulcradynamics/fulcra-context-mcp) |
+| 29 | **ClickHouse Loom** | Self-hosted MCP server for coding agents: memory linked to the functions and files it describes (flagged when that code changes), a code index with callers and change impact, document search, decision records and run history, stored in ClickHouse. Runs with Docker or the Helm chart. Apache-2.0 | [GitHub](https://github.com/ClickHouse/loom) |
+| 30 | **Health Vietnam** | Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) providing 5 read-only clinical and medical knowledge tools: 8-language health topic search, 2-level medical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, plus 5 installable `SKILL.md` skills and a 15-language health directory | [GitHub](https://github.com/healthvietnam/healthvietnam.com) · [Docs](https://healthvietnam.com/en/ai-agent) |
 
 ### Multimedia & Design
 
@@ -594,7 +637,7 @@ MCP servers for AI and machine learning capabilities.
 | 7 | **OrkasVideoStudio** | Local-first MCP toolkit for agent-driven video composition, editing, generation, and automatic assembly | [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) |
 | 8 | **GetMattered** | ATS resume scoring, job-description analysis, interview prep, cover letters, resume building and auto-apply that submits on the employer's own hiring system | [GitHub](https://github.com/getmattered/getmattered-mcp) |
 | 9 | **YouTube Transcript MCP** | MCP server for YouTube transcripts, video and channel search, channel browsing, and playlist extraction, returned as clean JSON or markdown for Claude, ChatGPT and other MCP clients | [GitHub](https://github.com/ZeroPointRepo/youtube-mcp) |
-| 10 | **Magic Hour** | Hosted MCP server for generating and editing video, images, and audio through 44 Magic Hour API tools | [GitHub](https://github.com/magichourhq/magic-hour-mcp) |
+| 10 | **Magic Hour** | Generate and edit video, images, and audio with the hosted Magic Hour MCP server | [Docs](https://magichour.ai/mcp) · [GitHub](https://github.com/magichourhq/magic-hour-mcp) |
 | 11 | **BulkTranscripts** | Hosted MCP server for YouTube transcripts of a single video, a whole channel or a playlist, with YouTube and in-channel search, channel and playlist listings, and new-upload tracking | [GitHub](https://github.com/pratie/bulktranscripts-mcp) |
 | 12 | **GetYouTubeTranscript** | Hosted MCP server (Streamable HTTP, OAuth or API key) for full YouTube video transcripts, YouTube and in-channel search, channel and playlist video lists, and a channel's latest uploads | [GitHub](https://github.com/tubeagentkit/youtube-mcp) |
 | 13 | **Hypnothera** | Hosted Streamable HTTP MCP for personalized guided hypnosis audio: search a free library of ready-made sessions, create sessions and multi-day journeys from a brief the user approves, and render audio in a chosen voice; OAuth with dynamic client registration | [GitHub](https://github.com/La-Salida/hypnothera-skill) |
@@ -609,6 +652,10 @@ MCP servers for AI and machine learning capabilities.
 | 22 | **Wisprs** | Hosted Streamable HTTP MCP server (OAuth) that transcribes audio, video and YouTube links in 100+ languages, then searches, summarizes, translates and exports the transcripts as TXT, SRT, VTT, DOCX or Markdown | [Docs](https://wisprs.co/mcp/setup) |
 | 23 | **CartViral** | Hosted MCP server (Streamable HTTP, OAuth 2.1 or API key) that imports products from a store or product link and makes vertical product videos (photo montages, AI story reels, creator UGC clips), product photos, carousels, static ads and listing copy for e-commerce, returning download links; it never posts to social accounts | [GitHub](https://github.com/artemecom/cartviral-mcp) |
 | 24 | **Makernice** | Generate AI videos and images with 17 models; every job is priced in USD before it runs. | [Docs](https://makernice.com/mcp/) |
+| 25 | **EggAPI** | Hosted Streamable HTTP MCP server for image and video generation. Registry `ai.eggapi/eggapi`, endpoint `https://api.eggapi.ai/mcp`. Users supply their own EggAPI Bearer API key. | [Docs](https://eggapi.ai/docs/mcp) |
+| 26 | **claude-codex-mcp** | Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows | [GitHub](https://github.com/x0doit/claude-codex-mcp) |
+| 27 | **Vodka GTA MCP** | Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally. | [Docs](https://vodkagta.com/tools/mcp-server) |
+| 28 | **OpenClips MCP** | Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render | [Docs](https://openclips.ai/mcp/) |
 
 
 
@@ -629,6 +676,7 @@ MCP servers for AI and machine learning capabilities.
   Code, Cursor, VS Code and Codex from one matrix | Windows, macOS |
 | 1 | **[vixl](https://github.com/vixl-ai/vixl)** | Local-first Tauri desktop coding agent with BYOK, Ollama / OpenAI-compatible hosts, and MCP (stdio/http/sse) | Windows, macOS, Linux |
 | 2 | **[Volt](https://github.com/LeulAria/VOLT)** | Open-source AI code editor on VS Code core with MCP client support; runs Claude Code, Codex, OpenCode and Kimi over ACP | Windows, macOS, Linux |
+| 3 | **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)** | Local-first desktop AI agent platform built with Rust and Tauri, with MCP support and approval before actions that change something | Windows |
 
 ### Mobile Applications
 
@@ -664,6 +712,7 @@ MCP servers for AI and machine learning capabilities.
 | 3 | [Phind](https://www.phind.com) | Developer-focused search with MCP | Web |
 | 4 | [Ontheia](https://ontheia.ai) | Self-hosted, open-source AI agent platform with native MCP support. Multi-provider, GDPR by design. | Web, Linux, MacOS, Windows |
 | 5 | [FLUJO](https://github.com/mario-andreschak/FLUJO) | Local-first visual AI agent builder and MCP client with server management, tool inspection, multi-model chat, and Docker deployment | Web, Windows, macOS, Linux |
+| 6 | [TulipFarm](https://github.com/TulipFarm/tulipfarm) | Open-source, self-hostable AI agent workspace that connects to official and custom MCP servers, with server-enforced permissions and approval-gated actions | Web |
 
 ## MCP Toolkits
 
@@ -701,6 +750,7 @@ MCP servers for AI and machine learning capabilities.
 | 5 | [MCP Config Doctor fixtures](https://github.com/supoju/mcp-config-doctor-fixtures) | Config fixtures | Redaction-safe Codex, Gemini CLI, and VS Code MCP client fixtures for validator tests and bug reports |
 | 6 | [Agent QA](https://github.com/vostride/agent-qa) | TypeScript | Local stdio MCP server for natural-language web and mobile regression tests with retained execution evidence |
 | 7 | [mcpreflight](https://github.com/xka0085-byte/mcpreflight) | Node.js | Read-only preflight for MCP endpoints and x402 payment challenges, plus a weekly public registry census |
+| 8 | [agentest](https://github.com/srpadmanabhuni/agentest) | Python | Local stdio MCP server that lets a coding agent judge a recorded agent run (OpenTelemetry trace or framework log) with offline, deterministic checks, such as a tool called with the wrong arguments or a skipped approval; no LLM judge |
 
 ### Utilities
 
@@ -968,7 +1018,7 @@ A representative selection is listed below:
 | 7 | **OrkasVideoStudio** | Local-first MCP toolkit for agent-driven video composition, editing, generation, and automatic assembly | [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) |
 | 8 | **GetMattered** | ATS resume scoring, job-description analysis, interview prep, cover letters, resume building and auto-apply that submits on the employer's own hiring system | [GitHub](https://github.com/getmattered/getmattered-mcp) |
 | 9 | **YouTube Transcript MCP** | MCP server for YouTube transcripts, video and channel search, channel browsing, and playlist extraction, returned as clean JSON or markdown for Claude, ChatGPT and other MCP clients | [GitHub](https://github.com/ZeroPointRepo/youtube-mcp) |
-| 10 | **Magic Hour** | Hosted MCP server for generating and editing video, images, and audio through 44 Magic Hour API tools | [GitHub](https://github.com/magichourhq/magic-hour-mcp) |
+| 10 | **Magic Hour** | Generate and edit video, images, and audio with the hosted Magic Hour MCP server | [Docs](https://magichour.ai/mcp) · [GitHub](https://github.com/magichourhq/magic-hour-mcp) |
 | 11 | **BulkTranscripts** | Hosted MCP server for YouTube transcripts of a single video, a whole channel or a playlist, with YouTube and in-channel search, channel and playlist listings, and new-upload tracking | [GitHub](https://github.com/pratie/bulktranscripts-mcp) |
 | 12 | **Tutorializer** | Hosted OAuth MCP for video tutorial definitions, rendered outputs, voiceovers and pronunciation rules. | [Config](https://github.com/tutorializer/claude-plugin) · [Docs](https://www.tutorializer.com/developers/#mcp) |
 | 13 | **Imagelato** | Hosted OAuth MCP for image-processing presets, projects, processed batches and webhook delivery health. | [Config](https://github.com/imagelato/claude-plugin) · [Docs](https://www.imagelato.com/developers/#claude-mcp) |
@@ -981,6 +1031,7 @@ A representative selection is listed below:
 | 20 | **CompressGIF** | Compress GIFs from HTTPS URLs, poll compression jobs, and check credit usage over Streamable HTTP with API key authentication. | [Docs](https://compressgif.net/docs) |
 | 21 | **KitCut** | Hosted remote MCP server (OAuth) that makes narrated, scored animated films from a chat: from an idea or a video template (event and speaker promos, invitations), with series projects and YouTube publishing | [Docs](https://kitcut.ai/docs/assistants) |
 | 22 | **Creative Claw** | Hosted MCP server for generating and editing images, video, and audio with reusable Characters and brand assets through OAuth | [GitHub](https://github.com/CreativeClawCo/creative-claw-marketplace) |
+| 23 | **UnlimitGen** | Generate images, short videos and speech via a hosted Streamable HTTP MCP server with bearer authentication and a subscription | [GitHub](https://github.com/unlimitgen/unlimitgen-mcp-starter) |
 
 
 
