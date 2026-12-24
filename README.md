@@ -141,6 +141,7 @@ MCP servers for managing infrastructure, containers, and DevOps workflows.
 | 72 | **TREK** | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. | [GitHub](https://github.com/liketrek/TREK) |
 | 73 | **Kilobat CLI** | Local stdio MCP server for macOS network diagnostics: DNS, latency, route inspection and host connectivity checks; GPL-3.0-only, macOS 14+ and Xcode 16+ for source installation | [GitHub](https://github.com/seifip/kilobat-cli) |
 | 74 | **12happy MCP** | Stdio MCP server (`npx -y 12happy-mcp`) for 12happy uptime monitoring: create, pause and check monitors on demand, read uptime reports, list and acknowledge incidents, start maintenance windows; MIT, needs a 12happy API key | [GitHub](https://github.com/12happyhq/12happy-mcp) |
+| 75 | **Apidly Cloud** | MCP server to launch and manage GPU servers on Apidly Cloud | [GitHub](https://github.com/apidly-ltd/apidly-mcp) |
 
 ### Database & Storage
 
