@@ -622,6 +622,7 @@ MCP servers for AI and machine learning capabilities.
 | 28 | **Fulcra Context** | Query personal health, sleep, workout, location, calendar and annotation data from Fulcra; hosted endpoint with OAuth or local via `uvx fulcra-context-mcp` | [GitHub](https://github.com/fulcradynamics/fulcra-context-mcp) |
 | 29 | **ClickHouse Loom** | Self-hosted MCP server for coding agents: memory linked to the functions and files it describes (flagged when that code changes), a code index with callers and change impact, document search, decision records and run history, stored in ClickHouse. Runs with Docker or the Helm chart. Apache-2.0 | [GitHub](https://github.com/ClickHouse/loom) |
 | 30 | **Health Vietnam** | Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) providing 5 read-only clinical and medical knowledge tools: 8-language health topic search, 2-level medical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, plus 5 installable `SKILL.md` skills and a 15-language health directory | [GitHub](https://github.com/healthvietnam/healthvietnam.com) · [Docs](https://healthvietnam.com/en/ai-agent) |
+| 31 | **ExhibitView Legaltech Intelligence** | Hosted, read-only remote MCP server (no auth) for 2026 legaltech funding rounds and acquisitions and upcoming legal and legaltech conferences through 2027, each record with source links; endpoint `https://mcp.exhibitview.net/public/mcp` | [GitHub](https://github.com/exhibitview-net/legaltech-intelligence) · [Docs](https://mcp.exhibitview.net/) |
 
 ### Multimedia & Design
 
