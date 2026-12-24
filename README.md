@@ -399,6 +399,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **Grades.com Reviews MCP** | Review management for businesses: read and search reviews across review sites and locations, draft replies that post only after you confirm, send review requests and check what AI assistants say about the business. Hosted Streamable HTTP MCP `https://mcp.grades.com/mcp` with OAuth 2.1 or an API key; needs a Grades.com account (14-day free trial). Registry `com.grades/review-management` | [GitHub](https://github.com/smart-sites/grades-reviews-mcp) |
 
 ### AI & Machine Learning
 
