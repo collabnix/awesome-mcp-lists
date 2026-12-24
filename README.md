@@ -558,6 +558,7 @@ MCP servers for AI and machine learning capabilities.
 | 34 | **Pitstop** | Check Claude Code task counts and handoff progress in a local queue over read-only stdio | [GitHub](https://github.com/jackpas23/pitstop) |
 | 35 | **TestMu Embody** | Hosted Streamable HTTP MCP (OAuth) that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome over CDP; agents see the screen, tap, type, run shell commands, install builds and read device logs. Endpoint `https://embody-mcp.lambdatest.com/mcp`; free plan with 500 credits, then paid per minute | [Website](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody) |
 | 36 | **QuorumProof** | Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for checking SHA-256 receipts, comparing C# and SQL Server rounding, and auditing live domain DNS/DMARC/SPF/CAA/DNSSEC posture; no API key required | [Docs](https://quorumproof.com/docs/) · [GitHub](https://github.com/Quorum-Proof/quorumproof-verify) |
+| 37 | **PHP Ready** | Check a WordPress site or plugin for PHP 8.3 to 8.5 readiness from public wordpress.org data. Hosted, read-only, no auth | [Docs](https://php-ready.vercel.app/developers) |
 
 ### Communication
 
