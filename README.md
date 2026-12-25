@@ -655,6 +655,7 @@ MCP servers for AI and machine learning capabilities.
 | 26 | **claude-codex-mcp** | Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows | [GitHub](https://github.com/x0doit/claude-codex-mcp) |
 | 27 | **Vodka GTA MCP** | Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally. | [Docs](https://vodkagta.com/tools/mcp-server) |
 | 28 | **OpenClips MCP** | Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render | [Docs](https://openclips.ai/mcp/) |
+| 29 | **Bump.fm Artist Audio & Rig Tools MCP** | All 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP MCP (+ 8 modular Agent Skills) | [GitHub](https://github.com/BumpIntoPresent/bump-tools-mcp) |
 
 
 
