@@ -655,6 +655,7 @@ MCP servers for AI and machine learning capabilities.
 | 26 | **claude-codex-mcp** | Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows | [GitHub](https://github.com/x0doit/claude-codex-mcp) |
 | 27 | **Vodka GTA MCP** | Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally. | [Docs](https://vodkagta.com/tools/mcp-server) |
 | 28 | **OpenClips MCP** | Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render | [Docs](https://openclips.ai/mcp/) |
+| 29 | **TuneSizzle** | Turn text prompts into AI-produced songs and music videos: search the public song catalog, read full lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages (9 tools). Hosted Streamable HTTP MCP `https://tunesizzle.com/mcp` · OAuth 2.1 (DCR + PKCE) · Registry `io.github.PeacekeeperMCP/tunesizzle`; browsing is free, generating songs or music videos uses account credits | [GitHub](https://github.com/PeacekeeperMCP/tunesizzle-mcp) · [Docs](https://tunesizzle.com/connect) |
 
 
 
