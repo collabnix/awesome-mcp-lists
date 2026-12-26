@@ -655,6 +655,7 @@ MCP servers for AI and machine learning capabilities.
 | 26 | **claude-codex-mcp** | Local stdio bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key); Node.js, zero dependencies, Windows | [GitHub](https://github.com/x0doit/claude-codex-mcp) |
 | 27 | **Vodka GTA MCP** | Analyze game frame times for 1% low FPS and stutter, check GPU compatibility against VODKA rules and look up troubleshooting guides locally. | [Docs](https://vodkagta.com/tools/mcp-server) |
 | 28 | **OpenClips MCP** | Hosted Streamable HTTP MCP server (OAuth 2.1, no API key) for generating AI videos, images and ads in OpenClips, with the exact credit cost shown before each render | [Docs](https://openclips.ai/mcp/) |
+| 29 | **Pulado Arcade Studio** | Design, customize, play-test, and publish HTML5 browser arcade games: browse games, apply templates, edit player/enemy/level/power-up specs and mods, wire built-in or generated sprites and music, and publish live pulado.app links (35 tools). Hosted Streamable HTTP MCP `https://www.pulado.com/mcp` · OAuth 2.1 (DCR + PKCE) · Registry `io.github.PeacekeeperMCP/pulado-arcade-studio`; free to start with starter credits, paid plans from $10/mo | [GitHub](https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp) · [Docs](https://www.pulado.com/connect) |
 
 
 
