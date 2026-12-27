@@ -490,6 +490,7 @@ MCP servers for AI and machine learning capabilities.
 | 82 | **awesome-sports-odds-mcp** | Curated list of sports betting odds MCP servers with one provider per sportsbook, book network, exchange or aggregator, plus Claude Code and Cursor connection snippets | [GitHub](https://github.com/GeminiGeorge22/awesome-sports-odds-mcp) |
 | 83 | **awesome-etsy-mcp** | Curated list of MCP servers for Etsy sellers and e-commerce research: Etsy API, live Etsy search and shop data, scraping platforms and other marketplaces | [GitHub](https://github.com/GeminiGeorge22/awesome-etsy-mcp) |
 | 84 | **Agnost AI MCP** | Hosted MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs; OAuth sign-in, free plan | [Docs](https://docs.agnost.ai/agnost-mcp-server) |
+| 85 | **Humanizer PRO** | Rewrite text you may edit, check how AI-like it reads, and see your word balance. Hosted server with OAuth sign-in | [GitHub](https://github.com/khadinakbarlabs/humanizer-pro-mcp) |
 
 ### Security & Authentication
 
