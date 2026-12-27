@@ -399,6 +399,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **DataRoute** | Unified public data API gateway and hosted Streamable HTTP MCP hub covering 20 live routes across Social (X, Reddit, YouTube, TikTok, Instagram), Sites (DNS/TLS/RDAP, Tranco/Majestic ranks), Web Capture (Markdown, screenshots, dossiers, structured extraction), and Search (autocomplete, Google SERP). Endpoint `https://dataroute.dev/mcp` · Bearer API key ($0.10 cardless starter credit, HTTP 200-only USD billing) | [GitHub](https://github.com/dataroute-dev/dataroute-mcp) · [Docs](https://dataroute.dev/mcp-docs) |
 
 ### AI & Machine Learning
 
