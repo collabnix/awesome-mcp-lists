@@ -253,6 +253,7 @@ MCP servers for web search, content access, and web automation.
 | 66 | **computer-use-mini** | Single-binary Rust MCP server and Chrome MV3 extension for background-first automation of signed-in Chrome tabs, native OS accessibility UI (macOS/Windows/Linux), filesystem, and persistent PTYs without stealing focus. | [GitHub](https://github.com/joenayer/computer-use-mini) |
 | 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
 | 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
+| 69 | **TranscriptFeed** | Read-only YouTube Transcript API and hosted Streamable HTTP MCP server (`https://transcriptfeed.com/mcp`, Official MCP Registry `io.github.transcriptfeed/transcriptfeed-mcp`) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks, plus metadata, playlists, comments, search, and 0-credit RSS polling. Also available as a [Dify Marketplace plugin](https://marketplace.dify.ai/plugin/transcriptfeed/transcriptfeed) | [GitHub](https://github.com/transcriptfeed/transcriptfeed-mcp) |
 
 ### Integrations & APIs
 
