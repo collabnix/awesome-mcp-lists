@@ -399,6 +399,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **Remote First Jobs** | Search remote jobs by role, country and salary via local stdio with a 24-hour data delay and no API key | [Docs](https://remotefirstjobs.com/mcp) |
 
 ### AI & Machine Learning
 
@@ -671,11 +672,10 @@ MCP servers for AI and machine learning capabilities.
 | 5 | **[MetaMCP](https://github.com/metatool-ai/metatool-app)** | Unified middleware MCP client | Windows, macOS, Linux |
 | 6 | **[Continue.dev](https://github.com/continuedev/continue)** | AI coding assistant for IDEs | VS Code, JetBrains |
 | 7 | **[MCPlato](https://mcplato.com/)** | Local-first desktop AI workspace with workspace-scoped MCP configuration and permission-aware tool use | Windows, macOS |
-| 8 | **[KyttoMCP](https://kytto.jakubhecht.sk/)** | Local control panel that manages MCP server configuration across Claude Desktop, Claude
-  Code, Cursor, VS Code and Codex from one matrix | Windows, macOS |
-| 1 | **[vixl](https://github.com/vixl-ai/vixl)** | Local-first Tauri desktop coding agent with BYOK, Ollama / OpenAI-compatible hosts, and MCP (stdio/http/sse) | Windows, macOS, Linux |
-| 2 | **[Volt](https://github.com/LeulAria/VOLT)** | Open-source AI code editor on VS Code core with MCP client support; runs Claude Code, Codex, OpenCode and Kimi over ACP | Windows, macOS, Linux |
-| 3 | **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)** | Local-first desktop AI agent platform built with Rust and Tauri, with MCP support and approval before actions that change something | Windows |
+| 8 | **[KyttoMCP](https://kytto.jakubhecht.sk/)** | Local control panel that manages MCP server configuration across Claude Desktop, Claude Code, Cursor, VS Code and Codex from one matrix | Windows, macOS |
+| 9 | **[vixl](https://github.com/vixl-ai/vixl)** | Local-first Tauri desktop coding agent with BYOK, Ollama / OpenAI-compatible hosts, and MCP (stdio/http/sse) | Windows, macOS, Linux |
+| 10 | **[Volt](https://github.com/LeulAria/VOLT)** | Open-source AI code editor on VS Code core with MCP client support; runs Claude Code, Codex, OpenCode and Kimi over ACP | Windows, macOS, Linux |
+| 11 | **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)** | Local-first desktop AI agent platform built with Rust and Tauri, with MCP support and approval before actions that change something | Windows |
 
 ### Mobile Applications
 
