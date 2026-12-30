@@ -399,6 +399,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **CheapCarRent** | Official hosted Streamable HTTP MCP for car rental search at 15,000 pickup points in 46 countries, 19 languages; no auth, read-only tools list_locations and search_cars. Remote MCP `https://cheapcarent.com/mcp` · Registry `com.cheapcarent/search` | [GitHub](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) · [Docs](https://cheapcarent.com/developers) |
 
 ### AI & Machine Learning
 
