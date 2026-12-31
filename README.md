@@ -736,6 +736,7 @@ MCP servers for AI and machine learning capabilities.
 | 3 | [stephencme/create-mcp-ts](https://github.com/stephencme/create-mcp-ts) | TypeScript | MCP server creator with templates |
 | 4 | [Upsonic/gpt-computer-assistant](https://github.com/Upsonic/gpt-computer-assistant) | Python | Framework for AI agents |
 | 5 | [p-funk/FEGIS](https://github.com/p-funk/FEGIS) | Python | Interactive agent framework |
+| 6 | [techfreaque/next-vibe](https://github.com/techfreaque/next-vibe) | TypeScript | One endpoint definition is served as an MCP tool, a CLI command and a web page |
 
 
 ### Testing Tools
