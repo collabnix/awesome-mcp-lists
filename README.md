@@ -254,6 +254,8 @@ MCP servers for web search, content access, and web automation.
 | 67 | **SeoByAgents** | Hosted Streamable HTTP MCP for keyword, SERP, backlink and AI-visibility research; OAuth or API key, account activation and paid per-call data | [Docs](https://seobyagents.com/docs) |
 | 68 | **Moltskin Browser** | Inspect pages, fill forms and capture screenshots in persistent local Chromium profiles through a stdio MCP server | [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 
+| 69 | **Tokino** | Hosted MCP at `https://tokino.ai/mcp`: a free, dated saved check of whether AI recommends a local business, plus OAuth-authenticated readers for saved AI answers, sources, rivals, Maps results, site findings, reviews and work awaiting action | [Docs](https://tokino.ai/developers) |
+
 ### Integrations & APIs
 
 MCP servers for accessing external services and APIs.
