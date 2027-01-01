@@ -281,7 +281,7 @@ MCP servers for accessing external services and APIs.
 | 19 | **dexpaprika-mcp** | Real-time DEX data across multiple blockchains with pool, token, OHLCV, and trade data. Free, no API key | [GitHub](https://github.com/coinpaprika/dexpaprika-mcp) |
 | 20 | **coinpaprika-mcp** | Crypto market data for thousands of coins and exchanges - tickers, OHLCV, historical prices. Free, no API key | [GitHub](https://github.com/coinpaprika/coinpaprika-mcp) |
 | 21 | **TWZRD Agent Intel** | Solana-native trust scoring and x402 payment receipt MCP server for AI agents - free preflight, paid signed V5 trust receipt. Streamable-HTTP transport | [GitHub](https://intel.twzrd.xyz) |
-| 22 | **nutrient-dws-mcp-server** | MCP server for Nutrient Document Web Services API - convert, merge, redact, sign, OCR, watermark, and extract documents | [GitHub](https://github.com/PSPDFKit/nutrient-dws-mcp-server) |
+| 22 | **Nutrient MCP** | Hosted Streamable HTTP MCP for document extraction: extract fields with citations, parse to Markdown or spatial JSON, classify and split documents. OAuth sign-in. Endpoint: `https://mcp.nutrient.io/mcp`. The local nutrient-dws-mcp-server is no longer supported | [Docs](https://www.nutrient.io/mcp/) |
 | 23 | **n8n-mcp-server** | MCP server for interacting with the n8n workflow automation API | [GitHub](https://github.com/leonardsellem/n8n-mcp-server) |
 | 24 | **Gmail-MCP-Server** | MCP server for Gmail integration - read, search, send, and manage emails in Claude Desktop | [GitHub](https://github.com/jasonsum/Gmail-MCP-Server) |
 | 25 | **short-video-maker** | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API. | [GitHub](https://github.com/gyoridavid/short-video-maker) |
