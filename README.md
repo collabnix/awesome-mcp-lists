@@ -399,6 +399,7 @@ MCP servers for accessing external services and APIs.
 | 137 | **Chord** | DEX swap quotes, token, wallet and market data from Chord's own on-chain index on EVM chains and Solana; swaps come back as unsigned transactions the user's own wallet signs. Read tools need no key. Remote MCP `https://api.getchord.xyz/v1/mcp` | [GitHub](https://github.com/getchordlabs/chord) |
 | 138 | **ChordSI** | Search, read and install the MIT web3 Agent Skills in Chord's store: token safety checks, wallet PnL, approval and scam checks, unsigned swaps. Search, read and install need no key. Remote MCP `https://chordsi.xyz/mcp` | [GitHub](https://github.com/tuantqse90/chordsi) |
 | 139 | **MoltNode** | Keyless JSON-RPC for many blockchains behind one endpoint: balances, blocks, logs, contract calls, and relay of a transaction the user already signed. No account or API key. Remote MCP `https://moltnode.ag/mcp`, or stdio via `npx moltnode-mcp`. MIT | [GitHub](https://github.com/tuantqse90/moltnode-mcp) |
+| 140 | **Medicare NPI & Provider Data MCP** | Hosted Streamable HTTP MCP server for U.S. public Medicare and NPI data: NPI lookup and search, billing-provider verification, 2020–2024 Medicare payment statistics, and ICD-10-CM/HCPCS code search (5 read-only tools, OAuth 2.1 via MCPize). Public CMS/NLM data only; CPT/CDT not supported. Remote MCP `https://medicare-npi-mcp.mcpize.run/mcp` | [GitHub](https://github.com/npidatalab/medicare-npi-mcp) |
 
 ### AI & Machine Learning
 
